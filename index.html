@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Monetisore | The YouTube strategy for coaches, consultants and info owners</title>
 <meta name="description" content="A done-with-you YouTube strategy that books more $3,000 to $5,000 clients every month for coaches, consultants and info owners. No upfront fee: paid only from revenue generated.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://monetisore.com/">
+<meta property="og:title" content="The YouTube strategy that books more $3,000 to $5,000 clients every month">
+<meta property="og:description" content="For coaches, consultants and info owners. No ads, no huge following, no upfront fee.">
+<meta property="og:image" content="https://monetisore.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#061026">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
@@ -127,9 +136,42 @@
     background: #FFFFFF; border-radius: 999px; padding: 6px 18px 6px 6px;
     box-shadow: 0 10px 28px rgba(0,0,0,0.3);
   }
-  .founder img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+  .founder img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
   .founder-name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px; color: var(--ink); line-height: 1.2; }
   .founder-role { font-size: 12px; color: #4A5468; line-height: 1.3; }
+  .note-logos { display: flex; align-items: center; gap: 8px; min-height: 22px; }
+  .logo-yt { height: 16px; width: auto; }
+  .logo-ig { height: 19px; width: 19px; }
+  .blur { filter: blur(3.5px); user-select: none; }
+  .money-wrap { position: relative; display: inline-block; }
+  .marker { position: absolute; left: -13px; top: -9px; width: calc(100% + 26px); height: calc(100% + 18px); overflow: visible; pointer-events: none; }
+  .logo-whop { height: 13px; width: auto; margin-top: 3px; }
+
+  /* ─── WHAT HAPPENS WHEN YOU BOOK ─── */
+  .process-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 48px; counter-reset: proc; }
+  .process-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 30px; }
+  .process-num { width: 40px; height: 40px; border-radius: 12px; background: rgba(37,99,235,0.18); color: var(--blue-soft); font-family: 'Sora', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .process-card h3 { font-size: 20px; margin-bottom: 8px; }
+  .process-card p { color: var(--muted); font-size: 15px; }
+
+  /* ─── FAQ ─── */
+  #faq { background: var(--bg2); }
+  .faq-list { max-width: 780px; margin: 48px auto 0; }
+  .faq-list details { border-bottom: 1px solid var(--border); }
+  .faq-list summary {
+    list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative;
+    font-family: 'Sora', sans-serif; font-weight: 600; font-size: 18px; color: var(--text);
+  }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after {
+    content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+    font-size: 26px; font-weight: 400; color: var(--blue-soft); transition: transform .2s;
+  }
+  .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  .faq-list details p { color: var(--muted); padding: 0 40px 22px 0; }
+  .foot-ig { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); text-decoration: none; }
+  .foot-ig:hover { color: var(--text); }
+  .foot-ig img { width: 18px; height: 18px; }
 
   /* ─── LOW RISK (the two proofs that are yours) ─── */
   #trust { background: var(--bg2); }
@@ -236,7 +278,7 @@
   /* ─── MOBILE ─── */
   @media (max-width: 860px) {
     section { padding: 64px 0; }
-    .trust-grid, .proof-grid, .step, .bonus { grid-template-columns: 1fr; }
+    .trust-grid, .proof-grid, .process-grid, .step, .bonus { grid-template-columns: 1fr; }
     .hero-grid { grid-template-columns: 1fr; grid-template-areas: "top" "visual" "bottom"; row-gap: 28px; }
     .hero-top, .hero-bottom { align-self: auto; }
     #hero h1 { margin-bottom: 0; }
@@ -263,6 +305,11 @@
     .note-steps { gap: 14px 6px; }
     .note-word { font-size: 12px; }
     .note-money { font-size: 14px; }
+    .logo-yt { height: 13px; }
+    .logo-ig { height: 16px; width: 16px; }
+    .logo-whop { height: 11px; }
+    .founder img { width: 46px; height: 46px; }
+    .faq-list summary { font-size: 16px; }
     .founder { right: 14px; bottom: 16px; }
     .hero-actions .btn { flex: 1 1 100%; }
   }
@@ -295,12 +342,12 @@
           <div class="note-tag">2026 STRATEGY</div>
           <div class="note-title">The 6-Step YouTube Strategy</div>
           <ol class="note-steps">
-            <li><span class="note-num">1</span><span class="note-word">A.I. research</span></li>
-            <li><span class="note-num">2</span><span class="note-word">Content</span></li>
-            <li><span class="note-num">3</span><span class="note-word">Tracking</span></li>
-            <li><span class="note-num">4</span><span class="note-word">VSL funnel</span></li>
-            <li><span class="note-num">5</span><span class="note-word">Analytics</span></li>
-            <li><span class="note-num">6</span><span class="note-money">$5,000</span></li>
+            <li><span class="note-num">1</span><span class="note-logos"><img class="logo-yt" src="assets/logo-youtube.png" alt="YouTube"><img class="logo-ig" src="assets/logo-instagram.png" alt="Instagram"></span></li>
+            <li><span class="note-num">2</span><span class="note-word blur" aria-hidden="true">Content</span></li>
+            <li><span class="note-num">3</span><span class="note-word blur" aria-hidden="true">Tracking</span></li>
+            <li><span class="note-num">4</span><span class="note-word blur" aria-hidden="true">VSL funnel</span></li>
+            <li><span class="note-num">5</span><span class="note-word blur" aria-hidden="true">Analytics</span></li>
+            <li><span class="note-num">6</span><span class="money-wrap"><span class="note-money">$5,000</span><svg class="marker" viewBox="0 0 110 48" preserveAspectRatio="none" aria-hidden="true"><path d="M14 9 C 40 1, 92 2, 104 18 C 112 32, 86 45, 52 45 C 20 45, 2 36, 5 22 C 7 13, 20 7, 34 5" fill="none" stroke="#E5342B" stroke-width="2.6" stroke-linecap="round"/></svg></span><img class="logo-whop" src="assets/logo-whop.png" alt="Whop"></li>
           </ol>
         </div>
         <div class="founder">
@@ -522,11 +569,68 @@
 </section>
 
 <!-- ═══════════ CTA ═══════════ -->
+<section id="process">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">After you book</span>
+      <h2 class="section-title">What happens when you book</h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <div class="process-num">1</div>
+        <h3>A 20-minute call</h3>
+        <p>We talk through your offer, your content and where you want your revenue to be.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-num">2</div>
+        <h3>Your custom strategy</h3>
+        <p>I send you a breakdown of how I would turn your content into booked calls. It's yours to keep either way.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-num">3</div>
+        <h3>We decide together</h3>
+        <p>If it's a fit, we agree the split and get started. If it isn't, no hard feelings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Questions</span>
+      <h2 class="section-title">Before you book</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Do I need a big channel?</summary>
+        <p>No. The strategy targets topics people are already searching for, so it doesn't depend on an audience you've already built.</p>
+      </details>
+      <details>
+        <summary>I'm on Instagram, not YouTube. Does this still work?</summary>
+        <p>Yes. The same research, content and tracking approach works for Reels, with your link in bio or your DMs feeding the same funnel.</p>
+      </details>
+      <details>
+        <summary>How does the revenue split work?</summary>
+        <p>There's no upfront fee. I take 20% to 40% of the revenue I help generate, depending on how much of the marketing and sales I take on.</p>
+      </details>
+      <details>
+        <summary>What if I don't have an offer yet?</summary>
+        <p>That's fine. Part of the partnership can be building a $3,000 to $5,000 offer around what you already teach.</p>
+      </details>
+      <details>
+        <summary>What do you need from me?</summary>
+        <p>Your expertise and your face on camera. I handle the research, titles, thumbnails, tracking and the funnel.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section id="cta">
   <div class="container">
     <div class="cta-box reveal">
-      <h2>Next steps</h2>
-      <p>A partnership, not a service. Here's how it works.</p>
+      <h2>The partnership</h2>
+      <p>A partnership, not a service. Simple terms.</p>
       <ol class="terms">
         <li><div class="terms-num">1</div><div><h4>Partnership only</h4><p>No agency, no freelancers. Strictly a partnership.</p></div></li>
         <li><div class="terms-num">2</div><div><h4>Zero upfront cost</h4><p>Performance based only. I only get paid from revenue I help generate.</p></div></li>
@@ -546,6 +650,7 @@
 <footer>
   <div class="container foot">
     <img src="assets/logo-white.svg" alt="Monetisore">
+    <a class="foot-ig" href="https://www.instagram.com/alamin.scales/" target="_blank" rel="noopener"><img src="assets/logo-instagram.png" alt="">@alamin.scales</a>
     <span>© 2026 Monetisore · <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></span>
   </div>
 </footer>
@@ -555,6 +660,9 @@
 </button>
 
 <script>
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  if (!location.hash) { window.scrollTo(0, 0); }
+
   var btn = document.getElementById('back-to-top');
   btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   window.addEventListener('scroll', function () { btn.classList.toggle('visible', window.scrollY > 500); }, { passive: true });
