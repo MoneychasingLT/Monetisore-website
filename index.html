@@ -3,894 +3,548 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al-Amin Lawal's Winning Strategy</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Monetisore | The YouTube strategy for coaches, consultants and info owners</title>
+<meta name="description" content="A done-with-you YouTube strategy that books more $3,000 to $5,000 clients every month for coaches, consultants and info owners. No upfront fee: paid only from revenue generated.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #080c14;
-    --bg2: #0d1320;
-    --bg3: #111827;
-    --gold: #f5e05f;
-    --gold2: #e6b830;
-    --teal: #27d6de;
-    --white: #f0f4ff;
-    --muted: #d3d4d5;
-    --grey: #8892a4;
-    --border: rgba(255,255,255,0.08);
-    --card: rgba(255,255,255,0.04);
+    --bg: #061026;        /* page background, deep navy */
+    --bg2: #0A1735;       /* alternate sections */
+    --bg3: #0F1F45;       /* raised boxes */
+    --card: rgba(255,255,255,0.035);
+    --border: rgba(255,255,255,0.09);
+    --text: #EEF2FF;
+    --muted: #A9B4CC;
+    --blue: #2563EB;      /* buttons (white text passes contrast) */
+    --blue-soft: #7FA6FF; /* blue text and details on dark */
+    --gold: #F2C94C;      /* money only */
+    --ink: #0B1F4B;       /* brand navy, on light surfaces */
   }
 
   html { scroll-behavior: smooth; }
-
   body {
-    background: var(--bg);
-    color: var(--white);
-    font-family: 'Inter', sans-serif;
-    font-size: 16px;
-    line-height: 1.7;
+    background: var(--bg); color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.65;
     overflow-x: hidden;
   }
+  img { max-width: 100%; display: block; }
+  a { color: var(--blue-soft); }
 
-  /* ─── LAYOUT ─── */
-  .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  .narrow { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 88px 0; }
+  h1, h2, h3 { font-family: 'Sora', sans-serif; letter-spacing: -0.02em; line-height: 1.15; }
 
-  /* Section vertical spacing — change 56px to add/remove gap between all sections */
-  section { padding: 56px 0; }
-
-  /* ─── PILL ─── */
-  .pill {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: rgba(229,57,53,0.15); border: 1px solid rgba(229,57,53,0.3);
-    color: #ef4444; font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
-    text-transform: uppercase; padding: 6px 16px; border-radius: 100px;
+  .eyebrow {
+    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--blue-soft); margin-bottom: 16px;
   }
-  .pill::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #ff6b6b; animation: pulse 2s infinite; }
-  @keyframes pulse { 0%,100%{opacity:1}50%{opacity:.3} }
+  .money { color: var(--gold); white-space: nowrap; }
+  .section-title { font-size: clamp(28px, 3.4vw, 40px); font-weight: 700; margin-bottom: 14px; }
+  .section-sub { color: var(--muted); font-size: 17px; max-width: 640px; }
+  .center { text-align: center; }
+  .center .section-sub { margin: 0 auto; }
+
+  /* ─── BUTTONS ─── */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 48px; padding: 14px 26px; border-radius: 12px;
+    font-family: 'Sora', sans-serif; font-weight: 600; font-size: 16px;
+    text-decoration: none; transition: transform .15s, background .15s, box-shadow .15s;
+  }
+  .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 28px rgba(37,99,235,0.35); }
+  .btn-primary:hover { background: #1D4FD7; transform: translateY(-2px); }
+  .btn-ghost { color: var(--text); border: 1px solid var(--border); background: transparent; }
+  .btn-ghost:hover { border-color: rgba(255,255,255,0.25); }
+  .btn svg { width: 18px; height: 18px; }
+
+  /* ─── NAV ─── */
+  .nav { position: sticky; top: 0; z-index: 50; background: rgba(6,16,38,0.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .nav-logo img { height: 34px; width: auto; }
+  .nav .btn { min-height: 44px; padding: 10px 20px; font-size: 15px; }
 
   /* ─── HERO ─── */
-  /* Top/bottom padding: change 48px to add/remove space above and below hero content */
   #hero {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    text-align: center; padding: 48px 20px 40px; /* ← first value = top gap, last = bottom gap */
-    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(45,212,191,0.06) 0%, transparent 70%),
-                radial-gradient(ellipse 60% 40% at 80% 80%, rgba(245,200,66,0.04) 0%, transparent 60%), var(--bg);
-    position: relative;
+    padding: 72px 0 88px;
+    background:
+      radial-gradient(ellipse 70% 60% at 85% 10%, rgba(37,99,235,0.18) 0%, transparent 65%),
+      var(--bg);
   }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+  #hero h1 { font-size: clamp(32px, 3.9vw, 48px); font-weight: 700; margin-bottom: 22px; }
+  .hero-sub { font-size: 19px; color: var(--muted); max-width: 520px; margin-bottom: 32px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 26px; }
+  .hero-note { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--muted); }
+  .hero-note svg { width: 20px; height: 20px; color: var(--gold); flex-shrink: 0; }
 
-  #hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background-image: radial-gradient(circle, rgba(255,255,255,0.03) 1px, transparent 1px);
-    background-size: 40px 40px;
-    pointer-events: none;
+  /* The thumbnail, rebuilt: photo + live note card */
+  .thumb {
+    position: relative; aspect-ratio: 5 / 4.4; border-radius: 22px; overflow: hidden;
+    background-color: #2F62A8;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.10) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.10) 1px, transparent 1px);
+    background-size: 26px 26px;
+    border: 1px solid rgba(255,255,255,0.14);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.45);
   }
-
-  .hero-tag { margin-bottom: 32px; }
-
-  h1 {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(28px, 3.8vw, 42px); /* ← change 52px to make bigger/smaller */
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-    color: var(--white);
-    margin-bottom: 24px;
-    max-width: 560px;
+  .thumb-photo {
+    position: absolute; right: 0; bottom: 0; height: 100%; width: 62%; object-fit: cover; object-position: center top;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 22%);
+            mask-image: linear-gradient(to right, transparent 0%, #000 22%);
   }
-
-  .highlight {
-    display: inline-block;
-    background: var(--gold);
-    color: #1a1200;
-    padding: 2px 14px;
-    border-radius: 6px;
+  .note {
+    position: absolute; left: 5%; top: 12%; width: 45%;
+    background-color: #F7F8FB;
+    background-image:
+      linear-gradient(rgba(11,31,75,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11,31,75,0.07) 1px, transparent 1px);
+    background-size: 16px 16px;
+    border-radius: 6px; padding: 18px 18px 20px; color: var(--ink);
+    transform: rotate(-2.5deg); box-shadow: 0 14px 34px rgba(0,0,0,0.35);
   }
+  .note-tag { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-align: right; margin-bottom: 8px; }
+  .note-title { font-family: 'Sora', sans-serif; font-size: clamp(14px, 1.5vw, 18px); font-weight: 700; line-height: 1.2; margin-bottom: 14px; }
+  .note-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; list-style: none; }
+  .note-steps li { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .note-num { width: 20px; height: 20px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .note-bar { width: 100%; height: 9px; border-radius: 3px; background: rgba(11,31,75,0.85); }
+  .note-bar.short { width: 70%; }
+  .note-word { font-family: 'Sora', sans-serif; font-weight: 700; font-size: clamp(11px, 1.15vw, 14px); color: var(--ink); }
+  .note-money { background: var(--gold); color: #1A1200; font-family: 'Sora', sans-serif; font-weight: 700; font-size: clamp(12px, 1.3vw, 15px); padding: 1px 8px; border-radius: 5px; }
+  .thumb-caption { margin-top: 14px; font-size: 14px; color: var(--muted); }
+  .thumb-caption strong { color: var(--text); font-weight: 600; }
 
-  .hero-sub {
-    font-size: clamp(19px, 2.5vw, 19px);
-    color: var(--muted);
-    max-width: 560px;
-    margin: 0 auto 28px; /* ← change 28px to adjust space between subtitle and image */
-  }
+  /* ─── LOW RISK (the two proofs that are yours) ─── */
+  #trust { background: var(--bg2); }
+  .trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+  .trust-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 34px; }
+  .trust-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(37,99,235,0.18); color: var(--blue-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+  .trust-icon svg { width: 24px; height: 24px; }
+  .trust-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .trust-card h3 { font-size: 24px; margin-bottom: 12px; }
+  .trust-card p { color: var(--muted); }
+  .trust-card p strong { color: var(--text); }
 
-  .hero-img-wrap {
-    width: 100%; max-width: 480px; /* ← change 480px to resize hero image on desktop */
-    border-radius: 16px; overflow: hidden;
-    border: 1px solid var(--border);
-    box-shadow: 0 0 80px rgba(45,212,191,0.1);
-  }
+  /* ─── SYSTEM PROOF ─── */
+  .proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+  .proof-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
+  .proof-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-soft); margin-bottom: 10px; }
+  .proof-card h3 { font-size: 22px; margin-bottom: 8px; }
+  .proof-card p { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
+  .proof-img { height: 250px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+  .proof-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
-  .hero-img-wrap img { width: 100%; display: block; }
-
-  /* ─── PROOF CARDS ─── */
-  .proof-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-  }
-
-  .proof-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px; padding: 28px;
-  }
-
-  .proof-label {
-    font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--teal); margin-bottom: 12px;
-  }
-
-  .proof-card h3 {
-    font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 700;
-    color: var(--white); margin-bottom: 8px; line-height: 1.2;
-  }
-
-  /* teal underline style for highlighted words in card headings */
-  .proof-card h3 .teal-word {
-    color: var(--teal);
-    text-decoration: underline;
-    text-decoration-color: var(--teal);
-    text-underline-offset: 4px;
-  }
-
-  .proof-card p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
-
-  .badge-real {
-    display: inline-block; background: var(--gold); color: #1a1200;
-    font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 4px 12px; border-radius: 4px;
-  }
-
-  .badge-track {
-    display: inline-block; background: rgba(45,212,191,0.15); color: var(--teal);
-    border: 1px solid rgba(45,212,191,0.3);
-    font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 4px 12px; border-radius: 4px;
-  }
-
-  /* equal-height images across both cards — change 240px to make taller/shorter */
-  .proof-card .img-wrap {
-    position: relative; margin-top: 16px;
-    height: 240px;
-    border-radius: 10px; overflow: visible;
-    border: 1px solid var(--border);
-  }
-
-  .proof-card .img-wrap img {
-    width: 100%; height: 100%; object-fit: cover; object-position: top;
-    display: block; border-radius: 10px; overflow: hidden;
-  }
-
-  /* Real $$$ annotation — sits to the left of card 1's image */
-  .real-money {
-    position: absolute; left: -52px; bottom: 40px;
-    display: flex; flex-direction: column; align-items: center; gap: 2px;
-    z-index: 2;
-  }
-
-  .real-money-label {
-    background: var(--gold); color: #1a1200;
-    font-size: 11px; font-weight: 800; letter-spacing: 0.04em;
-    padding: 4px 10px; border-radius: 6px; white-space: nowrap;
-  }
-
-  .real-money-arrow {
-    width: 20px; height: 28px;
-  }
-
-  /* ─── CALLOUT ─── */
-  .callout {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 48px 40px;
-    text-align: center;
-    max-width: 720px; margin: 0 auto;
-  }
-
-  .callout p { font-size: clamp(15px, 2.5vw, 18px); color: var(--muted); margin-bottom: 12px; }
-  .callout p strong { color: var(--white); }
-  .callout .accent { color: var(--gold); font-weight: 600; }
+  .callout { margin: 56px auto 0; max-width: 760px; background: var(--bg3); border: 1px solid var(--border); border-radius: 18px; padding: 40px; text-align: center; }
+  .callout p { font-size: 18px; color: var(--muted); margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .callout strong { color: var(--text); }
 
   /* ─── STEPS ─── */
   #steps { background: var(--bg2); }
+  .steps-head { margin-bottom: 72px; }
+  .steps-head .lead { color: var(--text); font-weight: 500; margin-top: 12px; }
+  .step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-bottom: 96px; }
+  .step:last-child { margin-bottom: 0; }
+  .step.reverse .step-media { order: -1; }
+  .step-num { width: 44px; height: 44px; border-radius: 12px; background: var(--blue); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 19px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .step h3 { font-size: clamp(22px, 2.6vw, 28px); margin-bottom: 12px; }
+  .step-intro { color: var(--muted); margin-bottom: 16px; }
+  .step-intro strong { color: var(--text); }
+  .step ul { list-style: none; margin-bottom: 20px; }
+  .step li { position: relative; padding-left: 22px; color: var(--muted); font-size: 15px; margin-bottom: 9px; }
+  .step li::before { content: ''; position: absolute; left: 0; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--blue-soft); }
+  .step li strong { color: var(--text); }
+  .step-media img { border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+  .box { border-radius: 12px; padding: 16px 20px; border: 1px solid var(--border); background: var(--bg3); }
+  .box-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-soft); margin-bottom: 6px; }
+  .box p { font-size: 15px; color: var(--muted); }
+  .box p strong { color: var(--text); }
+  .box.warn .box-label { color: #FF9C9C; }
+  .money-chip { display: inline-block; background: var(--gold); color: #1A1200; font-weight: 700; padding: 1px 9px; border-radius: 5px; }
 
-  .steps-title {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(20px, 2.4vw, 30px);
-    font-weight: 700; text-align: center;
-    margin-bottom: 12px;
-    letter-spacing: -0.01em;
-  }
+  /* ─── VS ─── */
+  .vs-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 20px; align-items: center; margin-top: 48px; }
+  .vs-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 30px; }
+  .vs-card.us { border-color: rgba(127,166,255,0.35); background: rgba(37,99,235,0.08); }
+  .vs-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .vs-card.us .vs-label { color: var(--blue-soft); }
+  .vs-item { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; margin-bottom: 12px; }
+  .vs-item svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; }
+  .them .vs-item { color: #8C97AF; }
+  .them .vs-item svg { color: #6B7690; }
+  .us .vs-item { color: var(--text); }
+  .us .vs-item svg { color: var(--blue-soft); }
+  .vs-badge { width: 52px; height: 52px; border-radius: 50%; background: var(--bg3); border: 1px solid var(--border); color: var(--text); font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
 
-  .steps-sub {
-    text-align: center; color: var(--muted);
-    font-size: 16px; margin-bottom: 16px;
-  }
+  .bonus { margin-top: 56px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+  .bonus h3 { font-size: 26px; margin-bottom: 12px; }
+  .bonus p { color: var(--muted); }
+  .bonus img { border-radius: 12px; border: 1px solid var(--border); }
 
-  .steps-sub2 {
-    text-align: center; color: var(--white);
-    font-weight: 500; margin-bottom: 72px;
-  }
+  /* ─── CTA ─── */
+  #cta { background: var(--bg2); }
+  .cta-box { max-width: 780px; margin: 0 auto; background: var(--bg3); border: 1px solid var(--border); border-radius: 24px; padding: clamp(36px, 7vw, 64px) clamp(24px, 6vw, 72px); text-align: center; }
+  .cta-box h2 { font-size: clamp(30px, 4vw, 46px); margin-bottom: 12px; }
+  .cta-box > p { color: var(--muted); margin-bottom: 40px; }
+  .terms { list-style: none; text-align: left; margin-bottom: 40px; }
+  .terms li { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 24px; }
+  .terms-num { width: 36px; height: 36px; border-radius: 50%; background: var(--blue); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .terms h4 { font-family: 'Sora', sans-serif; font-size: 17px; margin-bottom: 2px; }
+  .terms p { font-size: 15px; color: var(--muted); }
+  .cta-note { font-size: 14px; color: var(--muted); margin-top: 16px; }
 
-  .step-block {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px; align-items: center;
-    margin-bottom: 100px;
-  }
+  footer { border-top: 1px solid var(--border); padding: 32px 0; }
+  .foot { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted); }
+  .foot img { height: 26px; width: auto; }
 
-  .step-block.reverse { direction: rtl; }
-  .step-block.reverse > * { direction: ltr; }
-
-  .step-num {
-    width: 44px; height: 44px; border-radius: 10px;
-    background: var(--teal); color: #001a17;
-    font-family: 'Syne', sans-serif; font-weight: 800; font-size: 20px;
-    display: flex; align-items: center; justify-content: center;
-    margin-bottom: 16px;
-  }
-
-  .step-block h3 {
-    font-family: 'Syne', sans-serif; font-size: clamp(20px, 3vw, 28px);
-    font-weight: 700; color: var(--white); margin-bottom: 16px;
-  }
-  .step-block h3 .step-label,
-  .step-full-title .step-label {
-    color: var(--gold);
-  }
-
-  .step-block ul { list-style: none; padding: 0; margin: 0 0 20px; }
-  .step-block ul li {
-    position: relative; padding-left: 24px;
-    color: var(--muted); font-size: 15px; margin-bottom: 10px;
-  }
-  .step-block ul li::before {
-    content: '';
-    position: absolute; left: 0; top: 10px;
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--teal);
-  }
-  .step-block ul li strong { color: var(--white); }
-
-  /* full-width step (image below, larger) */
-  .step-block-full {
-    margin-bottom: 100px;
-  }
-
-  .step-full-title {
-    font-family: 'Syne', sans-serif; font-size: clamp(20px, 3vw, 28px);
-    font-weight: 700; color: var(--white); margin-bottom: 16px;
-  }
-
-  .step-full-list {
-    list-style: none; padding: 0; margin: 0 0 20px;
-  }
-
-  .step-full-list li {
-    position: relative; padding-left: 24px;
-    color: var(--muted); font-size: 15px; margin-bottom: 10px;
-  }
-
-  .step-full-list li::before {
-    content: '';
-    position: absolute; left: 0; top: 10px;
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--teal);
-  }
-
-  .step-full-list li strong { color: var(--white); }
-
-  /* ← change max-width here to resize the full-width step images */
-  .step-img-full {
-    width: 100%; max-width: 860px;
-    border-radius: 14px;
-    border: 1px solid var(--border);
-    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    display: block;
-  }
-
-  .insight-box {
-    background: rgba(245,200,66,0.06);
-    border: 1px solid rgba(245,200,66,0.2);
-    border-radius: 10px; padding: 16px 20px;
-    margin-top: 8px;
-  }
-  .insight-box .insight-label {
-    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
-  }
-  .insight-box p { font-size: 14px; color: var(--muted); }
-  .insight-box p strong { color: var(--white); background: rgba(245,200,66,0.2); padding: 1px 6px; border-radius: 4px; }
-
-  .wrong-box {
-    background: rgba(255,107,107,0.06);
-    border: 1px solid rgba(255,107,107,0.2);
-    border-radius: 10px; padding: 16px 20px;
-    margin-top: 8px;
-  }
-  .wrong-box .wrong-label {
-    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
-    text-transform: uppercase; color: #ff6b6b; margin-bottom: 8px;
-  }
-  .wrong-box p { font-size: 14px; color: var(--muted); }
-  .wrong-box p strong { color: var(--white); background: rgba(255,107,107,0.15); padding: 1px 6px; border-radius: 4px; }
-
-  .goal-box {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 10px; padding: 16px 20px;
-    margin-top: 8px;
-  }
-  .goal-box .goal-label {
-    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--teal); margin-bottom: 8px;
-  }
-  .goal-box p { font-size: 14px; color: var(--white); font-weight: 500; }
-
-  .step-img {
-    width: 100%; border-radius: 14px;
-    border: 1px solid var(--border);
-    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-  }
-
-  /* ─── VS SECTION ─── */
-  #vs { background: var(--bg); }
-
-  .vs-title {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(24px, 3vw, 38px);
-    font-weight: 700; text-align: center; margin-bottom: 48px;
-    letter-spacing: -0.01em;
-  }
-
-  .vs-grid {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    gap: 20px; align-items: center;
-    margin-bottom: 60px;
-  }
-
-  .vs-card {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 16px; padding: 28px;
-  }
-
-  .vs-card-label {
-    font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--grey); margin-bottom: 20px;
-  }
-
-  .vs-card.them .vs-item { color: #8892a4; text-decoration: line-through; font-size: 15px; margin-bottom: 12px; }
-  .vs-card.us .vs-item { color: var(--teal); font-size: 15px; margin-bottom: 12px; font-weight: 500; }
-
-  .vs-badge {
-    width: 52px; height: 52px; border-radius: 50%;
-    background: var(--gold); color: #1a1200;
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Syne', sans-serif; font-weight: 800; font-size: 13px;
-    flex-shrink: 0;
-  }
-
-  .bonus-block {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 16px; padding: 40px;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
-  }
-
-  .bonus-block h3 {
-    font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 700;
-    color: var(--muted);
-    text-decoration: underline;
-    text-decoration-color: var(--teal);
-    text-underline-offset: 4px;
-    margin-bottom: 12px;
-  }
-
-  .bonus-block p { font-size: 15px; color: var(--muted); }
-  .bonus-block a { color: var(--gold); text-decoration: none; }
-
-  .bonus-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); }
-
-  /* ─── NEXT STEPS ─── */
-  #cta {
-    background: var(--bg2);
-    text-align: center;
-  }
-
-  .cta-box {
-    background: var(--bg3); border: 1px solid var(--border);
-    border-radius: 24px; padding: clamp(40px, 8vw, 72px) clamp(24px, 6vw, 80px);
-    max-width: 760px; margin: 0 auto;
-  }
-
-  .cta-box h2 {
-    font-family: 'Inter', sans-serif; font-size: clamp(30px, 4vw, 52px);
-    font-weight: 700; margin-bottom: 48px; letter-spacing: -0.01em;
-  }
-
-  .next-steps { list-style: none; padding: 0; margin: 0 0 48px; text-align: left; }
-  .next-steps li {
-    display: flex; gap: 20px; align-items: flex-start;
-    margin-bottom: 28px;
-  }
-
-  .ns-num {
-    width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
-    background: var(--teal); color: #001a17;
-    font-family: 'Syne', sans-serif; font-weight: 800; font-size: 16px;
-    display: flex; align-items: center; justify-content: center;
-  }
-
-  .ns-text h4 { font-weight: 600; color: var(--white); margin-bottom: 4px; font-size: 16px; }
-  .ns-text p { font-size: 14px; color: var(--muted); }
-  .ns-text .gold-hl { background: var(--gold); color: #1a1200; padding: 1px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; }
-  .ns-text .teal-hl { background: rgba(45,212,191,0.15); color: var(--teal); border: 1px solid rgba(45,212,191,0.3); padding: 1px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; }
-
-  .cta-btn {
-    display: inline-flex; align-items: center; gap: 10px;
-    background: var(--gold); color: #1a1200;
-    font-family: 'Syne', sans-serif; font-weight: 700; font-size: 17px;
-    padding: 18px 32px; border-radius: 12px;
-    text-decoration: none; border: none; cursor: pointer;
-    transition: transform 0.15s, box-shadow 0.15s;
-    box-shadow: 0 8px 32px rgba(245,200,66,0.3);
-    max-width: 100%; word-break: break-all;
-  }
-  @media (max-width: 600px) {
-    .cta-btn { font-size: 12px; padding: 14px 16px; gap: 6px; }
-    .cta-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
-  }
-  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(245,200,66,0.4); }
-  .cta-btn svg { width: 20px; height: 20px; }
-
-  .cta-note { font-size: 13px; color: var(--muted); margin-top: 16px; }
-
-  footer { text-align: center; padding: 32px 20px; color: var(--muted); font-size: 13px; }
-
-  /* hide mobile badge on desktop */
-  .vs-badge-mobile { display: none; }
-
-  /* ─── MOBILE ─── */
-  @media (max-width: 768px) {
-    section { padding: 56px 0; }
-
-    .step-block { grid-template-columns: 1fr; gap: 32px; }
-    .step-block.reverse { direction: ltr; }
-
-    .vs-grid { grid-template-columns: 1fr; }
-    .vs-badge { display: none; }
-
-    /* Mobile VS badge — overlapping between cards */
-    .vs-grid { position: relative; }
-    .vs-badge-mobile {
-      display: flex;
-      position: absolute;
-      left: 50%;
-      top: 50%;
-      transform: translate(-50%, -50%) rotate(-8deg);
-      z-index: 10;
-      width: 56px; height: 56px; border-radius: 50%;
-      background: var(--gold); color: #1a1200;
-      align-items: center; justify-content: center;
-      font-family: 'Syne', sans-serif; font-weight: 800; font-size: 14px;
-      box-shadow: 0 4px 20px rgba(245,200,66,0.4);
-    }
-
-    .bonus-block { grid-template-columns: 1fr; }
-    .bonus-img-col { order: -1; }
-
-    .proof-grid { grid-template-columns: 1fr; }
-
-    .callout { padding: 32px 24px; }
-
-    .steps-sub2 { margin-bottom: 48px; }
-  }
-
-  @media (max-width: 480px) {
-    h1 { font-size: 32px; }
-    .cta-box { padding: 36px 20px; }
-  }
   /* ─── BACK TO TOP ─── */
   #back-to-top {
-    position: fixed; bottom: 28px; right: 24px; z-index: 999;
-    width: 44px; height: 44px; border-radius: 50%;
-    background: var(--gold); color: #1a1200;
-    border: none; cursor: pointer;
+    position: fixed; bottom: 24px; right: 20px; z-index: 60;
+    width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border);
+    background: var(--bg3); color: var(--text); cursor: pointer;
     display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 20px rgba(245,200,66,0.35);
-    opacity: 0; pointer-events: none;
-    transform: translateY(12px);
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .3s, transform .3s;
   }
   #back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
-  #back-to-top:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(245,200,66,0.5); }
   #back-to-top svg { width: 20px; height: 20px; }
 
-  /* ─── ANIMATIONS ─── */
-  /* Page load: hero fades + slides up */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(28px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeIn {
-    from { opacity: 0; }
-    to   { opacity: 1; }
+  /* ─── REVEAL ─── */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .65s cubic-bezier(.22,1,.36,1), transform .65s cubic-bezier(.22,1,.36,1); }
+  .reveal.revealed { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
   }
 
-  #hero .hero-tag  { animation: fadeUp 0.6s ease both; animation-delay: 0.05s; }
-  #hero h1         { animation: fadeUp 0.7s ease both; animation-delay: 0.18s; }
-  #hero .hero-sub  { animation: fadeUp 0.7s ease both; animation-delay: 0.30s; }
-  #hero .hero-img-wrap { animation: fadeUp 0.8s ease both; animation-delay: 0.44s; }
-
-  /* Scroll-reveal: elements start invisible until JS adds .revealed */
-  .reveal {
-    opacity: 0;
-    transform: translateY(32px);
-    transition: opacity 0.65s cubic-bezier(0.22,1,0.36,1), transform 0.65s cubic-bezier(0.22,1,0.36,1);
+  /* ─── MOBILE ─── */
+  @media (max-width: 860px) {
+    section { padding: 64px 0; }
+    .hero-grid, .trust-grid, .proof-grid, .step, .bonus { grid-template-columns: 1fr; }
+    .hero-grid { gap: 40px; }
+    .step { gap: 28px; margin-bottom: 72px; }
+    .step.reverse .step-media { order: 0; }
+    .vs-grid { grid-template-columns: 1fr; }
+    .vs-badge { margin: -8px auto; }
+    .bonus { padding: 28px; }
+    .callout { padding: 28px 22px; }
   }
-  .reveal.revealed {
-    opacity: 1;
-    transform: translateY(0);
+  @media (max-width: 520px) {
+    .nav-logo img { height: 28px; }
+    .nav .btn { padding: 8px 14px; font-size: 14px; }
+    .thumb { aspect-ratio: 4 / 5.4; }
+    .thumb-photo {
+      width: auto; height: 66%; aspect-ratio: 318 / 522; top: 5%; bottom: auto; left: 50%; right: auto;
+      transform: translateX(-50%); border-radius: 16px;
+      -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+              mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+    }
+    .note { width: 78%; top: auto; bottom: 5%; left: 6%; padding: 14px 14px 16px; }
+    .hero-actions .btn { flex: 1 1 100%; }
   }
-  /* stagger children inside a reveal-group */
-  .reveal-group > * {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s cubic-bezier(0.22,1,0.36,1), transform 0.6s cubic-bezier(0.22,1,0.36,1);
-  }
-  .reveal-group.revealed > *:nth-child(1) { opacity:1; transform:translateY(0); transition-delay:0s; }
-  .reveal-group.revealed > *:nth-child(2) { opacity:1; transform:translateY(0); transition-delay:0.12s; }
-  .reveal-group.revealed > *:nth-child(3) { opacity:1; transform:translateY(0); transition-delay:0.24s; }
-  .reveal-group.revealed > *:nth-child(4) { opacity:1; transform:translateY(0); transition-delay:0.36s; }
-  .reveal-group.revealed > *:nth-child(5) { opacity:1; transform:translateY(0); transition-delay:0.48s; }
-  .reveal-group.revealed > *:nth-child(6) { opacity:1; transform:translateY(0); transition-delay:0.60s; }
-
 </style>
 </head>
 <body>
 
-<!-- ═══════════════════ HERO ═══════════════════ -->
-<section id="hero">
-  <div class="hero-tag">
-    <span class="pill">Private, Do Not Share</span>
+<!-- To use your Cal.com link later: find every "mailto:alamin@monetisore.com?subject=Book%20a%20call" below and replace it with the link. -->
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="nav-logo" href="#hero" aria-label="Monetisore home"><img src="assets/logo-white.svg" alt="Monetisore"></a>
+    <a class="btn btn-primary" href="mailto:alamin@monetisore.com?subject=Book%20a%20call">Book a call</a>
   </div>
-  <h1>The YouTube Strategy to Get More <span class="highlight">$3,000 to $5,000</span> Clients Per Month</h1>
-  <p class="hero-sub">For your 1on1 mentorship, coaching program or consulting business. Without ads, without a huge following.</p>
-  <div class="hero-img-wrap">
-    <img src="https://i.ibb.co/TDPGLfnT/IMG-6577.png" alt="YouTube Strategy Overview" loading="lazy">
+</header>
+
+<main>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section id="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">For coaches, consultants and info owners</span>
+      <h1>The YouTube strategy that books more <span class="money">$3,000 to $5,000</span> clients every month</h1>
+      <p class="hero-sub">For your 1-on-1 mentorship, coaching program or consulting business. No ads, no huge following. Just a channel built to fill your calendar with qualified buyers.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:alamin@monetisore.com?subject=Book%20a%20call">Book a call</a>
+        <a class="btn btn-ghost" href="#steps">See the 6 steps</a>
+      </div>
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.4-1.3-2.2-3-2.2s-3 .8-3 2.2 1.3 1.9 3 2.3 3 1 3 2.4-1.3 2.3-3 2.3-3-.9-3-2.3"/></svg>
+        No upfront fee. I only get paid from revenue I help you generate.
+      </p>
+    </div>
+
+    <div>
+      <div class="thumb">
+        <img class="thumb-photo" src="assets/al-amin.jpg" alt="Al-Amin Lawal, founder of Monetisore">
+        <div class="note" aria-label="The 6-step YouTube strategy">
+          <div class="note-tag">2026 STRATEGY</div>
+          <div class="note-title">The 6-Step YouTube Strategy</div>
+          <ol class="note-steps">
+            <li><span class="note-num">1</span><span class="note-word">YouTube</span></li>
+            <li><span class="note-num">2</span><span class="note-bar" aria-hidden="true"></span></li>
+            <li><span class="note-num">3</span><span class="note-bar short" aria-hidden="true"></span></li>
+            <li><span class="note-num">4</span><span class="note-bar short" aria-hidden="true"></span></li>
+            <li><span class="note-num">5</span><span class="note-bar" aria-hidden="true"></span></li>
+            <li><span class="note-num">6</span><span class="note-money">$5,000</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="thumb-caption"><strong>Al-Amin Lawal</strong> · Founder, Monetisore</p>
+    </div>
   </div>
 </section>
 
-<!-- ═══════════════════ PROOF CARDS ═══════════════════ -->
+<!-- ═══════════ LOW RISK ═══════════ -->
+<section id="trust">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">How I work</span>
+      <h2 class="section-title">You see the work before you risk anything</h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-card reveal">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l1 3h3v15H5V6h3z"/><path d="M9 13l2 2 4-4"/></svg></div>
+        <div class="trust-label">Before we ever talk</div>
+        <h3>Your strategy is already built</h3>
+        <p>I research your channel, your offer and what is already working in your niche, then send you a custom breakdown of how I would turn YouTube into booked calls for you. <strong>You see my thinking before you spend a cent.</strong></p>
+      </div>
+      <div class="trust-card reveal">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+        <div class="trust-label">How I get paid</div>
+        <h3>Only when you do</h3>
+        <p>No retainer and no upfront fee. I take a <strong>20% to 40% share of the revenue I help generate</strong>, so the only way I win is if you do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SYSTEM PROOF ═══════════ -->
 <section id="proof">
   <div class="container">
+    <div class="center">
+      <span class="eyebrow">The system in action</span>
+      <h2 class="section-title">What this system produces</h2>
+    </div>
     <div class="proof-grid">
-      <div class="proof-card">
-        <div class="proof-label">Case Study</div>
-        <h3><span class="teal-word">YouTube Sales</span> After This Strategy</h3>
+      <div class="proof-card reveal">
+        <div class="proof-label">Revenue</div>
+        <h3>YouTube sales from a channel running this exact strategy</h3>
         <p>Small channel. No email list. No Instagram. Just the system.</p>
-        <span class="badge-real">Real Results</span>
-        <div class="img-wrap" style="position:relative;">
-          <div class="real-money">
-            <span class="real-money-label">Real $$$</span>
-            <svg class="real-money-arrow" viewBox="0 0 20 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 26 L10 4 M10 4 L4 11 M10 4 L16 11" stroke="#f5c842" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <img src="https://i.ibb.co/YFPQtt7K/IMG-6592.png" alt="Real results proof" loading="lazy">
-        </div>
+        <div class="proof-img"><img src="https://i.ibb.co/YFPQtt7K/IMG-6592.png" alt="Sales dashboard from a channel running this strategy" loading="lazy"></div>
       </div>
-      <div class="proof-card">
-        <div class="proof-label">Video Level Tracking</div>
-        <h3>Know <span class="teal-word">Exactly</span> Which Video Converts</h3>
-        <p>Track every lead back to the exact video that brought them.</p>
-        <span class="badge-track">Video Tracking</span>
-        <div class="img-wrap">
-          <img src="https://i.ibb.co/7mnFWr8/IMG-6593.png" alt="Video tracking dashboard" loading="lazy">
-        </div>
+      <div class="proof-card reveal">
+        <div class="proof-label">Video-level tracking</div>
+        <h3>Know exactly which video converts</h3>
+        <p>Every lead traced back to the exact video that brought them in.</p>
+        <div class="proof-img"><img src="https://i.ibb.co/7mnFWr8/IMG-6593.png" alt="Example video tracking dashboard" loading="lazy"></div>
       </div>
     </div>
-
-    <div style="margin-top: 60px;">
-      <div class="callout">
-        <p>There are patterns to YouTube... elements that make funnels convert... scripts that close $3K to $5K deals.</p>
-        <p><strong>You don't have time to figure it all out.</strong> <span class="accent">You're busy.</span></p>
-        <p>I've built the system. This strategy covers everything.</p>
-      </div>
+    <div class="callout reveal">
+      <p>There are patterns to YouTube. Funnels that convert. Scripts that close $3K to $5K deals.</p>
+      <p><strong>You don't have time to figure it all out.</strong> You're busy.</p>
+      <p>The system is built. This strategy covers all of it.</p>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════ 6 STEPS ═══════════════════ -->
+<!-- ═══════════ 6 STEPS ═══════════ -->
 <section id="steps">
   <div class="container">
-    <h2 class="steps-title">The <span style="color:var(--gold)">6 Step</span> YouTube Strategy</h2>
-    <p class="steps-sub">Most strategies fail because creators guess. They post, hope, and wonder why calls aren't booking.</p>
-    <p class="steps-sub2">We don't guess. We use A.I. to find what's already working.</p>
+    <div class="center steps-head">
+      <span class="eyebrow">The method</span>
+      <h2 class="section-title">The 6-step YouTube strategy</h2>
+      <p class="section-sub">Most creators guess. They post, hope, and wonder why calls aren't booking.</p>
+      <p class="lead">We don't guess. We use A.I. to find what's already working.</p>
+    </div>
 
-    <!-- Step 1 -->
-    <div class="step-block">
-      <div class="step-content">
+    <div class="step reveal">
+      <div>
         <div class="step-num">1</div>
-        <h3><span class="step-label">Step 1:</span> A.I. Research</h3>
-        <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Analyze your niche with A.I. tools to find exactly what's working right now.</p>
+        <h3>A.I. research</h3>
+        <p class="step-intro">Analyse your niche with A.I. tools to find exactly what's working right now.</p>
         <ul>
           <li><strong>Identify outlier videos</strong> that massively outperformed</li>
-          <li><strong>Study high intent keywords</strong> signaling buyers</li>
+          <li><strong>Study high-intent keywords</strong> that signal buyers</li>
           <li><strong>Map your competitive advantage</strong></li>
         </ul>
-        <div class="insight-box">
-          <div class="insight-label">Key Insight</div>
-          <p><strong>Step into existing traffic.</strong> YouTube already knows who wants this content.</p>
-        </div>
+        <div class="box"><div class="box-label">Key insight</div><p><strong>Step into existing traffic.</strong> YouTube already knows who wants this content.</p></div>
       </div>
+      <div class="step-media"><img src="https://i.ibb.co/n8Mrmby3/IMG-6570.png" alt="A.I. research step" loading="lazy"></div>
+    </div>
+
+    <div class="step reverse reveal">
       <div>
-        <img src="https://i.ibb.co/n8Mrmby3/IMG-6570.png" alt="AI Research step" class="step-img" loading="lazy">
+        <div class="step-num">2</div>
+        <h3>Content creation</h3>
+        <p class="step-intro"><strong>Title and thumbnail are 80% of success.</strong> The script doesn't matter until they click.</p>
+        <ul>
+          <li><strong>Titles engineered for clicks</strong> from our performance database</li>
+          <li><strong>A.I. thumbnails</strong> proven in your niche</li>
+          <li><strong>Video outlines</strong> so you speak naturally</li>
+        </ul>
       </div>
+      <div class="step-media"><img src="https://i.ibb.co/6JfX6zw1/IMG-6571.png" alt="Content creation step" loading="lazy"></div>
     </div>
 
-    <!-- Step 2 -->
-    <div class="step-block-full">
-      <div class="step-num">2</div>
-      <h3 class="step-full-title"><span class="step-label">Step 2:</span> Content Creation</h3>
-      <p style="color:var(--muted);font-size:15px;margin-bottom:16px;"><strong style="color:var(--gold)">Title and thumbnail = 80% of success.</strong> Script doesn't matter until they click.</p>
-      <ul class="step-full-list">
-        <li><strong>Titles engineered for clicks</strong> from our performance database</li>
-        <li><strong>A.I. thumbnails</strong> proven in your niche</li>
-        <li><strong>Video outlines</strong> so you speak authentically</li>
-      </ul>
-      <img src="https://i.ibb.co/6JfX6zw1/IMG-6571.png" alt="Content Creation step" class="step-img-full" loading="lazy">
-    </div>
-
-    <!-- Step 3 -->
-    <div class="step-block">
-      <div class="step-content">
+    <div class="step reveal">
+      <div>
         <div class="step-num">3</div>
-        <h3><span class="step-label">Step 3:</span> Publishing &amp; Tracking</h3>
-        <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Know exactly which videos drive revenue with video level tracking.</p>
+        <h3>Publishing and tracking</h3>
+        <p class="step-intro">Know exactly which videos drive revenue with video-level tracking.</p>
         <ul>
           <li><strong>Optimal posting times</strong> (6am to 12pm EST)</li>
-          <li><strong>Unique tracking link</strong> per video</li>
-          <li><strong>CTA:</strong> "work with me 1on1"</li>
+          <li><strong>A unique tracking link</strong> for every video</li>
+          <li><strong>One clear CTA:</strong> "work with me 1-on-1"</li>
         </ul>
-        <div class="wrong-box">
-          <div class="wrong-label">What Most Get Wrong</div>
-          <p><strong>"utm_source=youtube" tells you nothing.</strong> We track individual videos so you double down on what converts.</p>
-        </div>
+        <div class="box warn"><div class="box-label">What most get wrong</div><p><strong>"utm_source=youtube" tells you nothing.</strong> We track individual videos so you double down on what converts.</p></div>
       </div>
-      <div>
-        <img src="https://i.ibb.co/bTWmfH0/IMG-6572.png" alt="Publishing and Tracking step" class="step-img" loading="lazy">
-      </div>
+      <div class="step-media"><img src="https://i.ibb.co/bTWmfH0/IMG-6572.png" alt="Publishing and tracking step" loading="lazy"></div>
     </div>
 
-    <!-- Step 4 -->
-    <div class="step-block" style="margin-bottom:100px;">
-      <div class="step-content">
+    <div class="step reverse reveal">
+      <div>
         <div class="step-num">4</div>
-        <h3><span class="step-label">Step 4:</span> VSL Funnel</h3>
-        <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Content drives traffic. <strong style="color:var(--white)">Funnel converts it.</strong></p>
+        <h3>VSL funnel</h3>
+        <p class="step-intro">Content drives traffic. <strong>The funnel converts it.</strong></p>
         <ul>
-          <li><strong>VSL that pre sells</strong> and qualifies</li>
+          <li><strong>A VSL that pre-sells</strong> and qualifies</li>
           <li><strong>Videos hosted</strong> on Vidalytics</li>
-          <li><strong>Testimonials</strong> positioned for impact</li>
-          <li><strong>Application questions</strong> filtering buyers</li>
-          <li><strong>iClosed Calendar</strong> for booking</li>
+          <li><strong>Testimonials</strong> placed for impact</li>
+          <li><strong>Application questions</strong> that filter for buyers</li>
+          <li><strong>iClosed calendar</strong> for booking</li>
         </ul>
-        <div class="goal-box" style="margin-bottom:0;">
-          <div class="goal-label">The Goal</div>
-          <p>Only qualified, ready to buy prospects on your calendar.</p>
-        </div>
+        <div class="box"><div class="box-label">The goal</div><p>Only qualified, ready-to-buy prospects on your calendar.</p></div>
       </div>
+      <div class="step-media"><img src="https://i.ibb.co/hxwzZN1K/IMG-6573.png" alt="VSL funnel step" loading="lazy"></div>
+    </div>
+
+    <div class="step reveal">
       <div>
-        <img src="https://i.ibb.co/hxwzZN1K/IMG-6573.png" alt="VSL Funnel step" class="step-img" loading="lazy">
-      </div>
-    </div>
-
-    <!-- Step 5 -->
-    <div class="step-block-full">
-      <div class="step-num">5</div>
-      <h3 class="step-full-title"><span class="step-label">Step 5:</span> Analytics &amp; Sales</h3>
-      <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Track everything. Decide with data, not gut feelings.</p>
-      <ul class="step-full-list">
-        <li><strong>Every call tracked</strong> from YouTube</li>
-        <li><strong>Which video they watched</strong></li>
-        <li><strong>Show up and close rates</strong></li>
-        <li><strong>Revenue by content piece</strong></li>
-      </ul>
-      <p style="font-size:14px;color:var(--muted);margin-bottom:24px;">Real time Slack alerts when calls book with full context.</p>
-      <img src="https://i.ibb.co/wh49G5HV/IMG-6574.png" alt="Analytics and Sales step" class="step-img-full" loading="lazy">
-    </div>
-
-    <!-- Step 6 -->
-    <div class="step-block reverse" style="margin-bottom:0;">
-      <div class="step-content">
-        <div class="step-num">6</div>
-        <h3><span class="step-label">Step 6:</span> Payments</h3>
-        <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Use Whop for payments. Best financing options like SplitIt.</p>
+        <div class="step-num">5</div>
+        <h3>Analytics and sales</h3>
+        <p class="step-intro">Track everything. Decide with data, not gut feeling.</p>
         <ul>
-          <li>Client can't afford $3K? They do 6x $500</li>
-          <li><strong style="background:var(--gold);color:#1a1200;padding:2px 8px;border-radius:4px;">You get the full $3K upfront.</strong></li>
+          <li><strong>Every call tracked</strong> from YouTube</li>
+          <li><strong>Which video they watched</strong> before booking</li>
+          <li><strong>Show-up and close rates</strong></li>
+          <li><strong>Revenue by content piece</strong></li>
+        </ul>
+        <p class="step-intro" style="font-size:15px;margin-bottom:0;">Real-time Slack alerts the moment a call books, with full context.</p>
+      </div>
+      <div class="step-media"><img src="https://i.ibb.co/wh49G5HV/IMG-6574.png" alt="Analytics and sales step" loading="lazy"></div>
+    </div>
+
+    <div class="step reverse reveal">
+      <div>
+        <div class="step-num">6</div>
+        <h3>Payments</h3>
+        <p class="step-intro">Whop for payments, with financing options like SplitIt.</p>
+        <ul>
+          <li>Client can't afford <span class="money">$3K</span>? They pay 6 × <span class="money">$500</span></li>
+          <li><span class="money-chip">You get the full $3K upfront.</span></li>
           <li>Whop handles the rest.</li>
         </ul>
-        <div style="margin-top:16px;">
-          <span style="display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#1a1200;font-weight:700;font-size:14px;padding:8px 20px;border-radius:8px;">$3K Upfront — Get Paid Upfront!</span>
-        </div>
       </div>
-      <div>
-        <img src="https://i.ibb.co/wr6xvH1x/IMG-6575.png" alt="Payments step" class="step-img" loading="lazy">
-      </div>
+      <div class="step-media"><img src="https://i.ibb.co/wr6xvH1x/IMG-6575.png" alt="Payments step" loading="lazy"></div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════ VS ═══════════════════ -->
+<!-- ═══════════ VS ═══════════ -->
 <section id="vs">
   <div class="container">
-    <h2 class="vs-title">What Makes This Different</h2>
-
-    <div class="vs-grid">
-      <div class="vs-badge-mobile">VS</div>
+    <div class="center">
+      <span class="eyebrow">The difference</span>
+      <h2 class="section-title">What makes this different</h2>
+    </div>
+    <div class="vs-grid reveal">
       <div class="vs-card them">
-        <div class="vs-card-label">Traditional Approach</div>
-        <div class="vs-item">Guess what topics work</div>
-        <div class="vs-item">DIY thumbnails and titles</div>
-        <div class="vs-item">Generic "YouTube" tracking</div>
-        <div class="vs-item">Hope leads are qualified</div>
-        <div class="vs-item">No idea what's converting</div>
-        <div class="vs-item">No financing options</div>
+        <div class="vs-label">The usual approach</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Guess which topics will work</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>DIY thumbnails and titles</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Generic "YouTube" tracking</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Hope the leads are qualified</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No idea what's converting</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No financing options</div>
       </div>
-      <div class="vs-badge">VS</div>
+      <div class="vs-badge" aria-hidden="true">VS</div>
       <div class="vs-card us">
-        <div class="vs-card-label" style="color:var(--teal);">This Strategy</div>
-        <div class="vs-item">A.I. identifies proven winners</div>
-        <div class="vs-item">Done for you A.I. thumbnails</div>
-        <div class="vs-item">Video level attribution</div>
-        <div class="vs-item">Funnel filters for buyers</div>
-        <div class="vs-item">Real time revenue by video</div>
-        <div class="vs-item">Best customer financing</div>
+        <div class="vs-label">This strategy</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A.I. finds proven winners</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Done-for-you A.I. thumbnails</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Video-level attribution</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A funnel that filters for buyers</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Real-time revenue by video</div>
+        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>The best customer financing</div>
       </div>
     </div>
 
-    <!-- Bonus Growth -->
-    <div class="bonus-block">
+    <div class="bonus reveal">
       <div>
-        <p style="font-size:14px;color:var(--teal);font-weight:600;margin-bottom:12px;">Bonus Growth</p>
+        <span class="eyebrow">Bonus growth</span>
         <h3>It also grows your YouTube channel.</h3>
-        <p>Your brand, audience, and reach. I saved this for last because I know you care about revenue first.</p>
+        <p>Your brand, your audience, your reach. I saved this for last because I know you care about revenue first.</p>
       </div>
-      <div class="bonus-img-col">
-        <img src="https://i.ibb.co/rG3BPYzc/IMG-6600.png" alt="Channel growth bonus" class="bonus-img" loading="lazy">
-      </div>
+      <img src="https://i.ibb.co/rG3BPYzc/IMG-6600.png" alt="Channel growth" loading="lazy">
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════ CTA ═══════════════════ -->
+<!-- ═══════════ CTA ═══════════ -->
 <section id="cta">
   <div class="container">
-    <div class="cta-box">
-      <h2>Next Steps</h2>
-      <ul class="next-steps">
-        <li>
-          <div class="ns-num">1</div>
-          <div class="ns-text">
-            <h4>Partnership Only</h4>
-            <p>No agency, no freelancers. Strictly partnership.</p>
-          </div>
-        </li>
-        <li>
-          <div class="ns-num">2</div>
-          <div class="ns-text">
-            <h4>Zero Upfront Cost</h4>
-            <p><span class="gold-hl">NO upfront fee.</span> Performance based only. <span class="teal-hl">I only get paid from revenue I help generate.</span></p>
-          </div>
-        </li>
-        <li>
-          <div class="ns-num">3</div>
-          <div class="ns-text">
-            <h4>20% to 40% Revenue Split</h4>
-            <p>Depending on Marketing &amp; Sales duties.</p>
-          </div>
-        </li>
-      </ul>
-
-      <a href="mailto:alamin@monetisore.com" class="cta-btn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        alamin@monetisore.com
+    <div class="cta-box reveal">
+      <h2>Next steps</h2>
+      <p>A partnership, not a service. Here's how it works.</p>
+      <ol class="terms">
+        <li><div class="terms-num">1</div><div><h4>Partnership only</h4><p>No agency, no freelancers. Strictly a partnership.</p></div></li>
+        <li><div class="terms-num">2</div><div><h4>Zero upfront cost</h4><p>Performance based only. I only get paid from revenue I help generate.</p></div></li>
+        <li><div class="terms-num">3</div><div><h4>20% to 40% revenue split</h4><p>Depending on which marketing and sales duties I take on.</p></div></li>
+      </ol>
+      <a class="btn btn-primary" href="mailto:alamin@monetisore.com?subject=Book%20a%20call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+        Book a call
       </a>
-      <p class="cta-note">Reply to my email or reach out directly</p>
+      <p class="cta-note">Or email me directly at <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></p>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer>
-  <p>Thank you for your time.</p>
+  <div class="container foot">
+    <img src="assets/logo-white.svg" alt="Monetisore">
+    <span>© 2026 Monetisore · <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></span>
+  </div>
 </footer>
 
-<button id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 19V5M5 12l7-7 7 7"/>
-  </svg>
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
 <script>
-  /* ── Back to top ── */
-  const btn = document.getElementById('back-to-top');
-  window.addEventListener('scroll', () => {
-    btn.classList.toggle('visible', window.scrollY > 400);
-  }, { passive: true });
+  var btn = document.getElementById('back-to-top');
+  btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  window.addEventListener('scroll', function () { btn.classList.toggle('visible', window.scrollY > 500); }, { passive: true });
 
-  /* ── Scroll reveal ── */
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('revealed');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  /* Tag elements to reveal */
-  const revealSelectors = [
-    '.proof-card',
-    '.callout',
-    '.step-block',
-    '.step-block-full',
-    '.vs-title',
-    '.vs-grid',
-    '.bonus-block',
-    '.cta-box',
-    '.steps-title',
-    '.steps-sub',
-    '.steps-sub2',
-  ];
-
-  revealSelectors.forEach(sel => {
-    document.querySelectorAll(sel).forEach(el => {
-      el.classList.add('reveal');
-      observer.observe(el);
-    });
-  });
-
-  /* Stagger the proof grid cards together */
-  const proofGrid = document.querySelector('.proof-grid');
-  if (proofGrid) {
-    proofGrid.classList.add('reveal-group');
-    proofGrid.classList.remove('reveal');
-    observer.observe(proofGrid);
-  }
-
-  /* Stagger the next-steps list items */
-  const nextSteps = document.querySelector('.next-steps');
-  if (nextSteps) {
-    nextSteps.classList.add('reveal-group');
-    observer.observe(nextSteps);
-  }
-
-  /* Stagger the vs-grid cards */
-  const vsGrid = document.querySelector('.vs-grid');
-  if (vsGrid) {
-    vsGrid.classList.remove('reveal');
-    vsGrid.classList.add('reveal-group');
-    observer.observe(vsGrid);
-  }
-  /* ── Scroll to top when browser reads the page (speech synthesis ends) ── */
-  if (window.speechSynthesis) {
-    window.speechSynthesis.addEventListener('end', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-    /* Also catch the utterance-level end event for broader browser support */
-    const _origSpeak = window.speechSynthesis.speak.bind(window.speechSynthesis);
-    window.speechSynthesis.speak = function(utterance) {
-      utterance.addEventListener('end', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); }
       });
-      _origSpeak(utterance);
-    };
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('revealed'); });
   }
 </script>
 </body>
