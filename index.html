@@ -14,6 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#061026">
+<script>if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
@@ -351,7 +352,7 @@
           </ol>
         </div>
         <div class="founder">
-          <img src="assets/al-amin-avatar.jpg" alt="Al-Amin Lawal">
+          <img src="assets/founder.jpg" alt="Al-Amin Lawal">
           <div><div class="founder-name">Al-Amin Lawal</div><div class="founder-role">Founder, Monetisore</div></div>
         </div>
       </div>
@@ -660,8 +661,21 @@
 </button>
 
 <script>
-  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
-  if (!location.hash) { window.scrollTo(0, 0); }
+  /* Always open at the top (unless the link points to a section), even on iPhone Safari */
+  var userMoved = false;
+  ['touchstart', 'wheel', 'keydown'].forEach(function (ev) {
+    window.addEventListener(ev, function () { userMoved = true; }, { passive: true, once: true });
+  });
+  function toTop() {
+    if (location.hash || userMoved) return;
+    var root = document.documentElement, prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = prev;
+  }
+  toTop();
+  window.addEventListener('load', function () { toTop(); setTimeout(toTop, 60); });
+  window.addEventListener('pageshow', function (e) { if (!e.persisted) toTop(); });
 
   var btn = document.getElementById('back-to-top');
   btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
