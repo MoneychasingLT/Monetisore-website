@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Monetisore | The YouTube strategy for coaches, consultants and info owners</title>
-<meta name="description" content="A done-with-you YouTube strategy that books more $3,000 to $5,000 clients every month for coaches, consultants and info owners. No upfront fee: paid only from revenue generated.">
+<title>Monetisore | More clients from the content you already post</title>
+<meta name="description" content="I build the YouTube and Instagram system that turns your views into booked calls for your coaching program. No upfront fee: I only get paid from revenue I help you bring in.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://monetisore.com/">
-<meta property="og:title" content="The YouTube strategy that books more $3,000 to $5,000 clients every month">
-<meta property="og:description" content="For coaches, consultants and info owners. No ads, no huge following, no upfront fee.">
+<meta property="og:title" content="More $3,000 to $5,000 clients from the content you already post">
+<meta property="og:description" content="For coaches, consultants and info owners. No ads, no bigger following, no upfront fee.">
 <meta property="og:image" content="https://monetisore.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#061026">
+<meta name="theme-color" content="#03060F">
 <script>if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }</script>
 <link rel="icon" href="favicon.ico?v=2" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=2">
@@ -21,147 +21,129 @@
 <link rel="apple-touch-icon" href="assets/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #061026;        /* page background, deep navy */
-    --bg2: #0A1735;       /* alternate sections */
-    --bg3: #0F1F45;       /* raised boxes */
-    --card: rgba(255,255,255,0.035);
-    --border: rgba(255,255,255,0.09);
-    --text: #EEF2FF;
-    --muted: #A9B4CC;
-    --blue: #2563EB;      /* buttons (white text passes contrast) */
-    --blue-soft: #7FA6FF; /* blue text and details on dark */
-    --gold: #F2C94C;      /* money only */
-    --ink: #0B1F4B;       /* brand navy, on light surfaces */
+    --ink: #03060F;       /* page: blue black */
+    --deep: #070C1A;      /* quiet bands */
+    --line: #172038;      /* hairlines */
+    --text: #E8ECF7;
+    --muted: #8A95B0;
+    --blue: #2F63E8;      /* buttons */
+    --blue-soft: #8FB0FF; /* small details */
+    --gold: #F2C94C;      /* money, only inside the strategy sheet */
+    --paper: #EEF1F7;     /* the strategy sheet */
+    --navy: #0B1F4B;      /* text on paper */
   }
 
   html { scroll-behavior: smooth; }
   body {
-    background: var(--bg); color: var(--text);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.65;
-    overflow-x: hidden;
+    background: var(--ink); color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.65;
+    overflow-x: hidden; -webkit-font-smoothing: antialiased;
   }
   img { max-width: 100%; display: block; }
   a { color: var(--blue-soft); }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 3px; border-radius: 6px; }
 
-  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-  section { padding: 88px 0; }
-  h1, h2, h3 { font-family: 'Sora', sans-serif; letter-spacing: -0.02em; line-height: 1.15; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .band { padding: 112px 0; border-top: 1px solid var(--line); }
+  h1, h2, h3 { font-family: 'Sora', sans-serif; letter-spacing: -0.025em; line-height: 1.12; font-weight: 700; }
+  h2 { font-size: clamp(30px, 3.6vw, 42px); max-width: 18ch; }
+  .lede { color: var(--muted); font-size: 18px; max-width: 54ch; margin-top: 16px; }
 
-  .eyebrow {
-    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
-    text-transform: uppercase; color: var(--blue-soft); margin-bottom: 16px;
-  }
-  .money { color: var(--gold); white-space: nowrap; }
-  .section-title { font-size: clamp(28px, 3.4vw, 40px); font-weight: 700; margin-bottom: 14px; }
-  .section-sub { color: var(--muted); font-size: 17px; max-width: 640px; }
-  .center { text-align: center; }
-  .center .section-sub { margin: 0 auto; }
-
-  /* ─── BUTTONS ─── */
+  /* Buttons */
   .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    min-height: 48px; padding: 14px 26px; border-radius: 12px;
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 50px; padding: 14px 28px; border-radius: 10px;
     font-family: 'Sora', sans-serif; font-weight: 600; font-size: 16px;
-    text-decoration: none; transition: transform .15s, background .15s, box-shadow .15s;
+    text-decoration: none; background: var(--blue); color: #fff;
+    transition: background .15s;
   }
-  .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 28px rgba(37,99,235,0.35); }
-  .btn-primary:hover { background: #1D4FD7; transform: translateY(-2px); }
-  .btn-ghost { color: var(--text); border: 1px solid var(--border); background: transparent; }
-  .btn-ghost:hover { border-color: rgba(255,255,255,0.25); }
-  .btn svg { width: 18px; height: 18px; }
+  .btn:hover { background: #2453CC; }
+  .btn-small { min-height: 42px; padding: 9px 18px; font-size: 15px; }
 
-  /* ─── NAV ─── */
-  .nav { position: sticky; top: 0; z-index: 50; background: rgba(6,16,38,0.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
-  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  .nav-logo img { height: 34px; width: auto; }
-  .nav .btn { min-height: 44px; padding: 10px 20px; font-size: 15px; }
+  /* Nav */
+  .nav { position: sticky; top: 0; z-index: 50; background: rgba(3,6,15,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+  .nav-logo img { height: 30px; width: auto; }
 
-  /* ─── HERO ─── */
-  #hero {
-    padding: 72px 0 88px;
-    background:
-      radial-gradient(ellipse 70% 60% at 85% 10%, rgba(37,99,235,0.18) 0%, transparent 65%),
-      var(--bg);
-  }
-  .hero-grid {
-    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    grid-template-areas: "top visual" "bottom visual"; column-gap: 56px; row-gap: 0; align-items: center;
-  }
-  .hero-top { grid-area: top; align-self: end; }
-  .hero-visual { grid-area: visual; }
-  .hero-bottom { grid-area: bottom; align-self: start; }
-  #hero h1 { font-size: clamp(32px, 3.5vw, 44px); font-weight: 700; margin-bottom: 22px; }
-  .hero-sub { font-size: 19px; color: var(--muted); max-width: 520px; margin-bottom: 12px; }
-  .hero-ig { font-size: 15px; color: var(--muted); max-width: 520px; margin-bottom: 30px; }
-  .hero-ig strong { color: var(--blue-soft); font-weight: 600; }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 26px; }
-  .hero-note { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--muted); }
-  .hero-note svg { width: 20px; height: 20px; color: var(--gold); flex-shrink: 0; }
-  .eyebrow-short { display: none; }
+  /* Hero */
+  .hero { padding: 96px 0 120px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: 64px; align-items: center; }
+  .hero h1 { font-size: clamp(36px, 4.4vw, 54px); max-width: 15ch; }
+  .hero .lede { margin-top: 22px; }
+  .hero-actions { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+  .hero-fee { color: var(--muted); font-size: 15px; max-width: 30ch; line-height: 1.5; }
 
-  /* Hero visual: the strategy card on a blue grid, with the founder chip */
-  .system {
-    position: relative; border-radius: 22px; padding: 44px 32px 96px;
-    background-color: #2F62A8;
+  /* The strategy sheet: the one bold thing on the page */
+  .desk {
+    position: relative; border-radius: 20px; padding: 48px 36px 104px;
+    background-color: var(--deep);
     background-image:
-      linear-gradient(rgba(255,255,255,0.10) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.10) 1px, transparent 1px);
-    background-size: 26px 26px;
-    border: 1px solid rgba(255,255,255,0.14);
-    box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+      linear-gradient(rgba(143,176,255,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(143,176,255,0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+    border: 1px solid var(--line);
   }
-  .note {
-    background-color: #F7F8FB;
+  .sheet {
+    background-color: var(--paper);
     background-image:
-      linear-gradient(rgba(11,31,75,0.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(11,31,75,0.07) 1px, transparent 1px);
+      linear-gradient(rgba(11,31,75,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11,31,75,0.06) 1px, transparent 1px);
     background-size: 16px 16px;
-    border-radius: 8px; padding: 22px 22px 26px; color: var(--ink);
-    transform: rotate(-1.5deg); box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+    border-radius: 6px; padding: 24px 24px 28px; color: var(--navy);
+    transform: rotate(-1.5deg); box-shadow: 0 30px 70px rgba(0,0,0,0.6);
   }
-  .note-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-align: right; margin-bottom: 8px; color: #3A4A6B; }
-  .note-title { font-family: 'Sora', sans-serif; font-size: clamp(18px, 1.9vw, 23px); font-weight: 700; line-height: 1.2; margin-bottom: 20px; }
-  .note-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 10px; list-style: none; }
-  .note-steps li { display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; }
-  .note-num { width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-  .note-word { font-family: 'Sora', sans-serif; font-weight: 600; font-size: 14px; line-height: 1.25; color: var(--ink); }
-  .note-money { background: var(--gold); color: #1A1200; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 16px; padding: 1px 9px; border-radius: 5px; }
-  .founder {
-    position: absolute; right: 20px; bottom: 22px;
-    display: flex; align-items: center; gap: 12px;
-    background: #FFFFFF; border-radius: 999px; padding: 6px 18px 6px 6px;
-    box-shadow: 0 10px 28px rgba(0,0,0,0.3);
-  }
-  .founder img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
-  .founder-name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px; color: var(--ink); line-height: 1.2; }
-  .founder-role { font-size: 12px; color: #4A5468; line-height: 1.3; }
-  .note-logos { display: flex; align-items: center; gap: 8px; min-height: 22px; }
+  .sheet-for { font-size: 13px; color: #4A5A7B; margin-bottom: 6px; }
+  .sheet-title { font-family: 'Sora', sans-serif; font-size: clamp(19px, 1.9vw, 23px); font-weight: 700; line-height: 1.2; margin-bottom: 22px; }
+  .sheet-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 10px; list-style: none; }
+  .sheet-steps li { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  .sheet-num { width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .sheet-word { font-family: 'Sora', sans-serif; font-weight: 600; font-size: 14px; line-height: 1.25; }
+  .blur { filter: blur(3.5px); user-select: none; }
+  .sheet-logos { display: flex; align-items: center; gap: 8px; min-height: 22px; }
   .logo-yt { height: 16px; width: auto; }
   .logo-ig { height: 19px; width: 19px; }
-  .blur { filter: blur(3.5px); user-select: none; }
-  .money-wrap { position: relative; display: inline-block; }
-  .marker { position: absolute; left: -13px; top: -9px; width: calc(100% + 26px); height: calc(100% + 18px); overflow: visible; pointer-events: none; }
   .logo-whop { height: 13px; width: auto; margin-top: 3px; }
+  .money-wrap { position: relative; display: inline-block; }
+  .sheet-money { background: var(--gold); color: #1A1200; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 16px; padding: 1px 9px; border-radius: 5px; }
+  .marker { position: absolute; left: -13px; top: -9px; width: calc(100% + 26px); height: calc(100% + 18px); overflow: visible; pointer-events: none; }
+  .founder {
+    position: absolute; right: 22px; bottom: 24px;
+    display: flex; align-items: center; gap: 12px;
+    background: #fff; border-radius: 999px; padding: 6px 18px 6px 6px;
+  }
+  .founder img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+  .founder-name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px; color: var(--navy); line-height: 1.2; }
+  .founder-role { font-size: 12px; color: #4A5468; line-height: 1.3; }
 
-  /* ─── WHAT HAPPENS WHEN YOU BOOK ─── */
-  .process-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 48px; counter-reset: proc; }
-  .process-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 30px; }
-  .process-num { width: 40px; height: 40px; border-radius: 12px; background: rgba(37,99,235,0.18); color: var(--blue-soft); font-family: 'Sora', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
-  .process-card h3 { font-size: 20px; margin-bottom: 8px; }
-  .process-card p { color: var(--muted); font-size: 15px; }
+  /* How it works: a real sequence, so it gets numbers */
+  .steps { list-style: none; margin-top: 64px; border-top: 1px solid var(--line); }
+  .steps li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 24px; padding: 36px 0; border-bottom: 1px solid var(--line); }
+  .steps-num { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 36px; line-height: 1; color: var(--blue-soft); }
+  .steps h3 { font-size: 22px; margin-bottom: 8px; }
+  .steps p { color: var(--muted); max-width: 58ch; }
+  .steps p strong { color: var(--text); font-weight: 600; }
 
-  /* ─── FAQ ─── */
-  #faq { background: var(--bg2); }
-  .faq-list { max-width: 780px; margin: 48px auto 0; }
-  .faq-list details { border-bottom: 1px solid var(--border); }
+  /* Proof */
+  .proof { background: var(--deep); }
+  .proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
+  .proof-img { height: 300px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+  .proof-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .proof figcaption { margin-top: 18px; }
+  .proof figcaption strong { display: block; font-family: 'Sora', sans-serif; font-size: 18px; margin-bottom: 4px; }
+  .proof figcaption span { color: var(--muted); font-size: 15px; }
+
+  /* FAQ */
+  .faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
+  .faq-list details { border-bottom: 1px solid var(--line); }
+  .faq-list details:first-child { border-top: 1px solid var(--line); }
   .faq-list summary {
     list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative;
-    font-family: 'Sora', sans-serif; font-weight: 600; font-size: 18px; color: var(--text);
+    font-family: 'Sora', sans-serif; font-weight: 600; font-size: 18px;
   }
   .faq-list summary::-webkit-details-marker { display: none; }
   .faq-list summary::after {
@@ -169,150 +151,51 @@
     font-size: 26px; font-weight: 400; color: var(--blue-soft); transition: transform .2s;
   }
   .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
-  .faq-list details p { color: var(--muted); padding: 0 40px 22px 0; }
-  .foot-ig { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); text-decoration: none; }
-  .foot-ig:hover { color: var(--text); }
-  .foot-ig img { width: 18px; height: 18px; }
+  .faq-list details p { color: var(--muted); padding: 0 40px 24px 0; }
 
-  /* ─── LOW RISK (the two proofs that are yours) ─── */
-  #trust { background: var(--bg2); }
-  .trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
-  .trust-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 34px; }
-  .trust-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(37,99,235,0.18); color: var(--blue-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
-  .trust-icon svg { width: 24px; height: 24px; }
-  .trust-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-  .trust-card h3 { font-size: 24px; margin-bottom: 12px; }
-  .trust-card p { color: var(--muted); }
-  .trust-card p strong { color: var(--text); }
+  /* Close */
+  .close { text-align: center; }
+  .close h2 { margin: 0 auto; max-width: 16ch; }
+  .close .lede { margin: 16px auto 0; }
+  .close .btn { margin-top: 36px; }
+  .close-mail { margin-top: 18px; font-size: 15px; color: var(--muted); }
 
-  /* ─── SYSTEM PROOF ─── */
-  .proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
-  .proof-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
-  .proof-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-soft); margin-bottom: 10px; }
-  .proof-card h3 { font-size: 22px; margin-bottom: 8px; }
-  .proof-card p { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
-  .proof-img { height: 250px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
-  .proof-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-
-  .callout { margin: 56px auto 0; max-width: 760px; background: var(--bg3); border: 1px solid var(--border); border-radius: 18px; padding: 40px; text-align: center; }
-  .callout p { font-size: 18px; color: var(--muted); margin-bottom: 10px; }
-  .callout p:last-child { margin-bottom: 0; }
-  .callout strong { color: var(--text); }
-
-  /* ─── STEPS ─── */
-  #steps { background: var(--bg2); }
-  .steps-head { margin-bottom: 72px; }
-  .steps-head .lead { color: var(--text); font-weight: 500; margin-top: 12px; }
-  .step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-bottom: 96px; }
-  .step:last-child { margin-bottom: 0; }
-  .step.reverse .step-media { order: -1; }
-  .step-num { width: 44px; height: 44px; border-radius: 12px; background: var(--blue); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 19px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
-  .step h3 { font-size: clamp(22px, 2.6vw, 28px); margin-bottom: 12px; }
-  .step-intro { color: var(--muted); margin-bottom: 16px; }
-  .step-intro strong { color: var(--text); }
-  .step ul { list-style: none; margin-bottom: 20px; }
-  .step li { position: relative; padding-left: 22px; color: var(--muted); font-size: 15px; margin-bottom: 9px; }
-  .step li::before { content: ''; position: absolute; left: 0; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--blue-soft); }
-  .step li strong { color: var(--text); }
-  .step-media img { border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
-  .box { border-radius: 12px; padding: 16px 20px; border: 1px solid var(--border); background: var(--bg3); }
-  .box-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-soft); margin-bottom: 6px; }
-  .box p { font-size: 15px; color: var(--muted); }
-  .box p strong { color: var(--text); }
-  .box.warn .box-label { color: #FF9C9C; }
-  .money-chip { display: inline-block; background: var(--gold); color: #1A1200; font-weight: 700; padding: 1px 9px; border-radius: 5px; }
-
-  /* ─── VS ─── */
-  .vs-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 20px; align-items: center; margin-top: 48px; }
-  .vs-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 30px; }
-  .vs-card.us { border-color: rgba(127,166,255,0.35); background: rgba(37,99,235,0.08); }
-  .vs-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
-  .vs-card.us .vs-label { color: var(--blue-soft); }
-  .vs-item { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; margin-bottom: 12px; }
-  .vs-item svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; }
-  .them .vs-item { color: #8C97AF; }
-  .them .vs-item svg { color: #6B7690; }
-  .us .vs-item { color: var(--text); }
-  .us .vs-item svg { color: var(--blue-soft); }
-  .vs-badge { width: 52px; height: 52px; border-radius: 50%; background: var(--bg3); border: 1px solid var(--border); color: var(--text); font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
-
-  .bonus { margin-top: 56px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
-  .bonus h3 { font-size: 26px; margin-bottom: 12px; }
-  .bonus p { color: var(--muted); }
-  .bonus img { border-radius: 12px; border: 1px solid var(--border); }
-
-  /* ─── CTA ─── */
-  #cta { background: var(--bg2); }
-  .cta-box { max-width: 780px; margin: 0 auto; background: var(--bg3); border: 1px solid var(--border); border-radius: 24px; padding: clamp(36px, 7vw, 64px) clamp(24px, 6vw, 72px); text-align: center; }
-  .cta-box h2 { font-size: clamp(30px, 4vw, 46px); margin-bottom: 12px; }
-  .cta-box > p { color: var(--muted); margin-bottom: 40px; }
-  .terms { list-style: none; text-align: left; margin-bottom: 40px; }
-  .terms li { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 24px; }
-  .terms-num { width: 36px; height: 36px; border-radius: 50%; background: var(--blue); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .terms h4 { font-family: 'Sora', sans-serif; font-size: 17px; margin-bottom: 2px; }
-  .terms p { font-size: 15px; color: var(--muted); }
-  .cta-note { font-size: 14px; color: var(--muted); margin-top: 16px; }
-
-  footer { border-top: 1px solid var(--border); padding: 32px 0; }
+  footer { border-top: 1px solid var(--line); padding: 32px 0; }
   .foot { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted); }
-  .foot img { height: 26px; width: auto; }
+  .foot img { height: 24px; width: auto; }
+  .foot a { color: var(--muted); text-decoration: none; }
+  .foot a:hover { color: var(--text); }
 
-  /* ─── BACK TO TOP ─── */
-  #back-to-top {
-    position: fixed; bottom: 24px; right: 20px; z-index: 60;
-    width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border);
-    background: var(--bg3); color: var(--text); cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .3s, transform .3s;
-  }
-  #back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
-  #back-to-top svg { width: 20px; height: 20px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-  /* ─── REVEAL ─── */
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .65s cubic-bezier(.22,1,.36,1), transform .65s cubic-bezier(.22,1,.36,1); }
-  .reveal.revealed { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; transition: none; }
-    html { scroll-behavior: auto; }
-  }
-
-  /* ─── MOBILE ─── */
   @media (max-width: 860px) {
-    section { padding: 64px 0; }
-    .trust-grid, .proof-grid, .process-grid, .step, .bonus { grid-template-columns: 1fr; }
-    .hero-grid { grid-template-columns: 1fr; grid-template-areas: "top" "visual" "bottom"; row-gap: 28px; }
-    .hero-top, .hero-bottom { align-self: auto; }
-    #hero h1 { margin-bottom: 0; }
-    .step { gap: 28px; margin-bottom: 72px; }
-    .step.reverse .step-media { order: 0; }
-    .vs-grid { grid-template-columns: 1fr; }
-    .vs-badge { margin: -8px auto; }
-    .bonus { padding: 28px; }
-    .callout { padding: 28px 22px; }
+    .band { padding: 80px 0; }
+    .hero { padding: 48px 0 80px; }
+    .hero-grid, .faq-grid, .proof-grid { grid-template-columns: 1fr; }
+    .hero-grid { gap: 48px; }
+    .faq-grid { gap: 32px; }
   }
   @media (max-width: 520px) {
-    .nav-logo img { height: 28px; }
-    .nav .btn { padding: 8px 14px; font-size: 14px; }
-    #hero { padding: 28px 0 64px; }
-    .eyebrow-full { display: none; }
-    .eyebrow-short { display: inline; }
-    .eyebrow { margin-bottom: 12px; }
-    #hero h1 { font-size: 30px; }
-    .hero-sub { font-size: 17px; }
-    .hero-ig { margin-bottom: 24px; }
-    .system { padding: 28px 18px 84px; border-radius: 18px; }
-    .note { padding: 18px 14px 20px; }
-    .note-title { font-size: 17px; margin-bottom: 16px; }
-    .note-steps { gap: 14px 6px; }
-    .note-word { font-size: 12px; }
-    .note-money { font-size: 14px; }
+    body { font-size: 16px; }
+    .nav-logo img { height: 26px; }
+    .hero h1 { font-size: 34px; }
+    .lede { font-size: 17px; }
+    .hero-actions .btn { flex: 1 1 100%; }
+    .desk { padding: 30px 18px 88px; border-radius: 16px; }
+    .sheet { padding: 18px 14px 22px; }
+    .sheet-title { font-size: 17px; margin-bottom: 16px; }
+    .sheet-steps { gap: 14px 6px; }
+    .sheet-word { font-size: 12px; }
+    .sheet-money { font-size: 14px; }
     .logo-yt { height: 13px; }
     .logo-ig { height: 16px; width: 16px; }
     .logo-whop { height: 11px; }
-    .founder img { width: 46px; height: 46px; }
-    .faq-list summary { font-size: 16px; }
     .founder { right: 14px; bottom: 16px; }
-    .hero-actions .btn { flex: 1 1 100%; }
+    .founder img { width: 44px; height: 44px; }
+    .steps li { grid-template-columns: 48px minmax(0, 1fr); gap: 16px; padding: 28px 0; }
+    .steps-num { font-size: 28px; }
+    .proof-img { height: 240px; }
+    .faq-list summary { font-size: 16px; }
   }
 </style>
 </head>
@@ -321,344 +204,138 @@
 <!-- Booking link: every "Book a call" button points to the Google Calendar booking page https://calendar.app.google/EyyWxpr6vkSLadYcA -->
 
 <header class="nav">
-  <div class="container nav-inner">
-    <a class="nav-logo" href="#hero" aria-label="Monetisore home"><img src="assets/logo-white.svg" alt="Monetisore"></a>
-    <a class="btn btn-primary" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">Book a call</a>
+  <div class="wrap nav-inner">
+    <a class="nav-logo" href="#top" aria-label="Monetisore home"><img src="assets/logo-white.svg" alt="Monetisore"></a>
+    <a class="btn btn-small" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">Book a call</a>
   </div>
 </header>
 
-<main>
+<main id="top">
 
-<!-- ═══════════ HERO ═══════════ -->
-<section id="hero">
-  <div class="container hero-grid">
-    <div class="hero-top">
-      <span class="eyebrow"><span class="eyebrow-full">For coaches, consultants and info owners</span><span class="eyebrow-short">For coaches &amp; info owners</span></span>
-      <h1>The YouTube strategy that books more <span class="money">$3,000 to $5,000</span> clients every month</h1>
-    </div>
-
-    <div class="hero-visual">
-      <div class="system">
-        <div class="note" aria-label="The 6-step YouTube strategy">
-          <div class="note-tag">2026 STRATEGY</div>
-          <div class="note-title">The 6-Step YouTube Strategy</div>
-          <ol class="note-steps">
-            <li><span class="note-num">1</span><span class="note-logos"><img class="logo-yt" src="assets/logo-youtube.png" alt="YouTube"><img class="logo-ig" src="assets/logo-instagram.png" alt="Instagram"></span></li>
-            <li><span class="note-num">2</span><span class="note-word blur" aria-hidden="true">Content</span></li>
-            <li><span class="note-num">3</span><span class="note-word blur" aria-hidden="true">Tracking</span></li>
-            <li><span class="note-num">4</span><span class="note-word blur" aria-hidden="true">VSL funnel</span></li>
-            <li><span class="note-num">5</span><span class="note-word blur" aria-hidden="true">Analytics</span></li>
-            <li><span class="note-num">6</span><span class="money-wrap"><span class="note-money">$5,000</span><svg class="marker" viewBox="0 0 110 48" preserveAspectRatio="none" aria-hidden="true"><path d="M14 9 C 40 1, 92 2, 104 18 C 112 32, 86 45, 52 45 C 20 45, 2 36, 5 22 C 7 13, 20 7, 34 5" fill="none" stroke="#E5342B" stroke-width="2.6" stroke-linecap="round"/></svg></span><img class="logo-whop" src="assets/logo-whop.png" alt="Whop"></li>
-          </ol>
-        </div>
-        <div class="founder">
-          <img src="assets/founder.jpg" alt="Al-Amin Lawal">
-          <div><div class="founder-name">Al-Amin Lawal</div><div class="founder-role">Founder, Monetisore</div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="hero-bottom">
-      <p class="hero-sub">For your 1-on-1 mentorship, coaching program or consulting business. No ads, no huge following.</p>
-      <p class="hero-ig"><strong>Growing on Instagram instead?</strong> The same system works for Reels.</p>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>More $3,000 to $5,000 clients from the content you already post</h1>
+      <p class="lede">I build the YouTube and Instagram system that turns your views into booked calls for your coaching program, mentorship or consulting. No ads, and you don't need a bigger following.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">Book a call</a>
-        <a class="btn btn-ghost" href="#steps">See the 6 steps</a>
+        <a class="btn" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">Book a call</a>
+        <p class="hero-fee">No upfront fee. I only get paid from revenue I help you bring in.</p>
       </div>
-      <p class="hero-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.4-1.3-2.2-3-2.2s-3 .8-3 2.2 1.3 1.9 3 2.3 3 1 3 2.4-1.3 2.3-3 2.3-3-.9-3-2.3"/></svg>
-        No upfront fee. I only get paid from revenue I help you generate.
-      </p>
     </div>
-  </div>
-</section>
 
-<!-- ═══════════ LOW RISK ═══════════ -->
-<section id="trust">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow">How I work</span>
-      <h2 class="section-title">You see the work before you risk anything</h2>
-    </div>
-    <div class="trust-grid">
-      <div class="trust-card reveal">
-        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l1 3h3v15H5V6h3z"/><path d="M9 13l2 2 4-4"/></svg></div>
-        <div class="trust-label">Before we ever talk</div>
-        <h3>Your strategy is already built</h3>
-        <p>I research your channel, your offer and what is already working in your niche, then send you a custom breakdown of how I would turn YouTube into booked calls for you. <strong>You see my thinking before you spend a cent.</strong></p>
+    <div class="desk">
+      <div class="sheet" aria-label="A strategy built for your channel">
+        <div class="sheet-for">Built for your channel</div>
+        <div class="sheet-title">Your 6 step content strategy</div>
+        <ol class="sheet-steps">
+          <li><span class="sheet-num">1</span><span class="sheet-logos"><img class="logo-yt" src="assets/logo-youtube.png" alt="YouTube"><img class="logo-ig" src="assets/logo-instagram.png" alt="Instagram"></span></li>
+          <li><span class="sheet-num">2</span><span class="sheet-word blur" aria-hidden="true">Content</span></li>
+          <li><span class="sheet-num">3</span><span class="sheet-word blur" aria-hidden="true">Tracking</span></li>
+          <li><span class="sheet-num">4</span><span class="sheet-word blur" aria-hidden="true">VSL funnel</span></li>
+          <li><span class="sheet-num">5</span><span class="sheet-word blur" aria-hidden="true">Analytics</span></li>
+          <li><span class="sheet-num">6</span><span class="money-wrap"><span class="sheet-money">$5,000</span><svg class="marker" viewBox="0 0 110 48" preserveAspectRatio="none" aria-hidden="true"><path d="M14 9 C 40 1, 92 2, 104 18 C 112 32, 86 45, 52 45 C 20 45, 2 36, 5 22 C 7 13, 20 7, 34 5" fill="none" stroke="#E5342B" stroke-width="2.6" stroke-linecap="round"/></svg></span><img class="logo-whop" src="assets/logo-whop.png" alt="Whop"></li>
+        </ol>
       </div>
-      <div class="trust-card reveal">
-        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-        <div class="trust-label">How I get paid</div>
-        <h3>Only when you do</h3>
-        <p>No retainer and no upfront fee. I take a <strong>20% to 40% share of the revenue I help generate</strong>, so the only way I win is if you do.</p>
+      <div class="founder">
+        <img src="assets/founder.jpg" alt="Al-Amin Lawal">
+        <div><div class="founder-name">Al-Amin Lawal</div><div class="founder-role">Founder, Monetisore</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ SYSTEM PROOF ═══════════ -->
-<section id="proof">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow">The system in action</span>
-      <h2 class="section-title">What this system produces</h2>
-    </div>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lede">You see the work before you risk anything.</p>
+    <ol class="steps">
+      <li>
+        <span class="steps-num">1</span>
+        <div>
+          <h3>I study your channel and send you a strategy</h3>
+          <p>I go through your content, your offer and what's working in your niche right now, then record you a short video showing how your channel could bring in more calls. <strong>It's free and yours to keep.</strong></p>
+        </div>
+      </li>
+      <li>
+        <span class="steps-num">2</span>
+        <div>
+          <h3>We build it together</h3>
+          <p>You bring the expertise and your face on camera. I handle the research, the titles and thumbnails, the tracking and the path from viewer to booked call.</p>
+        </div>
+      </li>
+      <li>
+        <span class="steps-num">3</span>
+        <div>
+          <h3>I get paid when you do</h3>
+          <p>No retainer and nothing upfront. I take <strong>20% to 40% of the extra revenue</strong> I help bring in, depending on how much of the marketing and sales I take on.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band proof" id="proof">
+  <div class="wrap">
+    <h2>What this system produces</h2>
     <div class="proof-grid">
-      <div class="proof-card reveal">
-        <div class="proof-label">Revenue</div>
-        <h3>YouTube sales from a channel running this exact strategy</h3>
-        <p>Small channel. No email list. No Instagram. Just the system.</p>
-        <div class="proof-img"><img src="https://i.ibb.co/YFPQtt7K/IMG-6592.png" alt="Sales dashboard from a channel running this strategy" loading="lazy"></div>
-      </div>
-      <div class="proof-card reveal">
-        <div class="proof-label">Video-level tracking</div>
-        <h3>Know exactly which video converts</h3>
-        <p>Every lead traced back to the exact video that brought them in.</p>
-        <div class="proof-img"><img src="https://i.ibb.co/7mnFWr8/IMG-6593.png" alt="Example video tracking dashboard" loading="lazy"></div>
-      </div>
-    </div>
-    <div class="callout reveal">
-      <p>There are patterns to YouTube. Funnels that convert. Scripts that close $3K to $5K deals.</p>
-      <p><strong>You don't have time to figure it all out.</strong> You're busy.</p>
-      <p>The system is built. This strategy covers all of it.</p>
+      <figure>
+        <div class="proof-img"><img src="https://i.ibb.co/YFPQtt7K/IMG-6592.png" alt="Sales dashboard from a channel running this system" loading="lazy"></div>
+        <figcaption><strong>Sales from a small channel running this system</strong><span>No email list. No Instagram. Just the system.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="proof-img"><img src="https://i.ibb.co/7mnFWr8/IMG-6593.png" alt="Dashboard showing which video each lead came from" loading="lazy"></div>
+        <figcaption><strong>You know exactly which video converts</strong><span>Every lead is traced back to the video that brought them in.</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ 6 STEPS ═══════════ -->
-<section id="steps">
-  <div class="container">
-    <div class="center steps-head">
-      <span class="eyebrow">The method</span>
-      <h2 class="section-title">The 6-step YouTube strategy</h2>
-      <p class="section-sub">Most creators guess. They post, hope, and wonder why calls aren't booking.</p>
-      <p class="lead">We don't guess. We use A.I. to find what's already working.</p>
-    </div>
-
-    <div class="step reveal">
-      <div>
-        <div class="step-num">1</div>
-        <h3>A.I. research</h3>
-        <p class="step-intro">Analyse your niche with A.I. tools to find exactly what's working right now.</p>
-        <ul>
-          <li><strong>Identify outlier videos</strong> that massively outperformed</li>
-          <li><strong>Study high-intent keywords</strong> that signal buyers</li>
-          <li><strong>Map your competitive advantage</strong></li>
-        </ul>
-        <div class="box"><div class="box-label">Key insight</div><p><strong>Step into existing traffic.</strong> YouTube already knows who wants this content.</p></div>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/n8Mrmby3/IMG-6570.png" alt="A.I. research step" loading="lazy"></div>
-    </div>
-
-    <div class="step reverse reveal">
-      <div>
-        <div class="step-num">2</div>
-        <h3>Content creation</h3>
-        <p class="step-intro"><strong>Title and thumbnail are 80% of success.</strong> The script doesn't matter until they click.</p>
-        <ul>
-          <li><strong>Titles engineered for clicks</strong> from our performance database</li>
-          <li><strong>A.I. thumbnails</strong> proven in your niche</li>
-          <li><strong>Video outlines</strong> so you speak naturally</li>
-        </ul>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/6JfX6zw1/IMG-6571.png" alt="Content creation step" loading="lazy"></div>
-    </div>
-
-    <div class="step reveal">
-      <div>
-        <div class="step-num">3</div>
-        <h3>Publishing and tracking</h3>
-        <p class="step-intro">Know exactly which videos drive revenue with video-level tracking.</p>
-        <ul>
-          <li><strong>Optimal posting times</strong> (6am to 12pm EST)</li>
-          <li><strong>A unique tracking link</strong> for every video</li>
-          <li><strong>One clear CTA:</strong> "work with me 1-on-1"</li>
-        </ul>
-        <div class="box warn"><div class="box-label">What most get wrong</div><p><strong>"utm_source=youtube" tells you nothing.</strong> We track individual videos so you double down on what converts.</p></div>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/bTWmfH0/IMG-6572.png" alt="Publishing and tracking step" loading="lazy"></div>
-    </div>
-
-    <div class="step reverse reveal">
-      <div>
-        <div class="step-num">4</div>
-        <h3>VSL funnel</h3>
-        <p class="step-intro">Content drives traffic. <strong>The funnel converts it.</strong></p>
-        <ul>
-          <li><strong>A VSL that pre-sells</strong> and qualifies</li>
-          <li><strong>Videos hosted</strong> on Vidalytics</li>
-          <li><strong>Testimonials</strong> placed for impact</li>
-          <li><strong>Application questions</strong> that filter for buyers</li>
-          <li><strong>iClosed calendar</strong> for booking</li>
-        </ul>
-        <div class="box"><div class="box-label">The goal</div><p>Only qualified, ready-to-buy prospects on your calendar.</p></div>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/hxwzZN1K/IMG-6573.png" alt="VSL funnel step" loading="lazy"></div>
-    </div>
-
-    <div class="step reveal">
-      <div>
-        <div class="step-num">5</div>
-        <h3>Analytics and sales</h3>
-        <p class="step-intro">Track everything. Decide with data, not gut feeling.</p>
-        <ul>
-          <li><strong>Every call tracked</strong> from YouTube</li>
-          <li><strong>Which video they watched</strong> before booking</li>
-          <li><strong>Show-up and close rates</strong></li>
-          <li><strong>Revenue by content piece</strong></li>
-        </ul>
-        <p class="step-intro" style="font-size:15px;margin-bottom:0;">Real-time Slack alerts the moment a call books, with full context.</p>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/wh49G5HV/IMG-6574.png" alt="Analytics and sales step" loading="lazy"></div>
-    </div>
-
-    <div class="step reverse reveal">
-      <div>
-        <div class="step-num">6</div>
-        <h3>Payments</h3>
-        <p class="step-intro">Whop for payments, with financing options like SplitIt.</p>
-        <ul>
-          <li>Client can't afford <span class="money">$3K</span>? They pay 6 × <span class="money">$500</span></li>
-          <li><span class="money-chip">You get the full $3K upfront.</span></li>
-          <li>Whop handles the rest.</li>
-        </ul>
-      </div>
-      <div class="step-media"><img src="https://i.ibb.co/wr6xvH1x/IMG-6575.png" alt="Payments step" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ VS ═══════════ -->
-<section id="vs">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow">The difference</span>
-      <h2 class="section-title">What makes this different</h2>
-    </div>
-    <div class="vs-grid reveal">
-      <div class="vs-card them">
-        <div class="vs-label">The usual approach</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Guess which topics will work</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>DIY thumbnails and titles</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Generic "YouTube" tracking</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Hope the leads are qualified</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No idea what's converting</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No financing options</div>
-      </div>
-      <div class="vs-badge" aria-hidden="true">VS</div>
-      <div class="vs-card us">
-        <div class="vs-label">This strategy</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A.I. finds proven winners</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Done-for-you A.I. thumbnails</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Video-level attribution</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A funnel that filters for buyers</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Real-time revenue by video</div>
-        <div class="vs-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>The best customer financing</div>
-      </div>
-    </div>
-
-    <div class="bonus reveal">
-      <div>
-        <span class="eyebrow">Bonus growth</span>
-        <h3>It also grows your YouTube channel.</h3>
-        <p>Your brand, your audience, your reach. I saved this for last because I know you care about revenue first.</p>
-      </div>
-      <img src="https://i.ibb.co/rG3BPYzc/IMG-6600.png" alt="Channel growth" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ CTA ═══════════ -->
-<section id="process">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow">After you book</span>
-      <h2 class="section-title">What happens when you book</h2>
-    </div>
-    <div class="process-grid">
-      <div class="process-card reveal">
-        <div class="process-num">1</div>
-        <h3>A 30-minute call</h3>
-        <p>We talk through your offer, your content and where you want your revenue to be.</p>
-      </div>
-      <div class="process-card reveal">
-        <div class="process-num">2</div>
-        <h3>Your custom strategy</h3>
-        <p>I send you a breakdown of how I would turn your content into booked calls. It's yours to keep either way.</p>
-      </div>
-      <div class="process-card reveal">
-        <div class="process-num">3</div>
-        <h3>We decide together</h3>
-        <p>If it's a fit, we agree the split and get started. If it isn't, no hard feelings.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow">Questions</span>
-      <h2 class="section-title">Before you book</h2>
-    </div>
+<section class="band" id="faq">
+  <div class="wrap faq-grid">
+    <h2>Before you book</h2>
     <div class="faq-list">
       <details>
         <summary>Do I need a big channel?</summary>
-        <p>No. The strategy targets topics people are already searching for, so it doesn't depend on an audience you've already built.</p>
+        <p>No. The strategy goes after topics people are already searching for, so it doesn't depend on an audience you've already built.</p>
       </details>
       <details>
         <summary>I'm on Instagram, not YouTube. Does this still work?</summary>
-        <p>Yes. The same research, content and tracking approach works for Reels, with your link in bio or your DMs feeding the same funnel.</p>
+        <p>Yes. The same research, content and tracking works for Reels, with your bio link or your DMs feeding the same path to a call.</p>
       </details>
       <details>
-        <summary>How does the revenue split work?</summary>
-        <p>There's no upfront fee. I take 20% to 40% of the revenue I help generate, depending on how much of the marketing and sales I take on.</p>
+        <summary>How does the revenue share work?</summary>
+        <p>There's no upfront fee. I take 20% to 40% of the revenue I help bring in, depending on how much of the marketing and sales I take on.</p>
       </details>
       <details>
-        <summary>What if I don't have an offer yet?</summary>
-        <p>That's fine. Part of the partnership can be building a $3,000 to $5,000 offer around what you already teach.</p>
+        <summary>What if I don't have a program yet?</summary>
+        <p>That's fine. Part of the partnership can be building a $3,000 to $5,000 program around what you already teach.</p>
       </details>
       <details>
         <summary>What do you need from me?</summary>
-        <p>Your expertise and your face on camera. I handle the research, titles, thumbnails, tracking and the funnel.</p>
+        <p>Your expertise and your face on camera. I handle the research, titles, thumbnails, tracking and the path to booked calls.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section id="cta">
-  <div class="container">
-    <div class="cta-box reveal">
-      <h2>The partnership</h2>
-      <p>A partnership, not a service. Simple terms.</p>
-      <ol class="terms">
-        <li><div class="terms-num">1</div><div><h4>Partnership only</h4><p>No agency, no freelancers. Strictly a partnership.</p></div></li>
-        <li><div class="terms-num">2</div><div><h4>Zero upfront cost</h4><p>Performance based only. I only get paid from revenue I help generate.</p></div></li>
-        <li><div class="terms-num">3</div><div><h4>20% to 40% revenue split</h4><p>Depending on which marketing and sales duties I take on.</p></div></li>
-      </ol>
-      <a class="btn btn-primary" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
-        Book a call
-      </a>
-      <p class="cta-note">Or email me directly at <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></p>
-    </div>
+<section class="band close" id="book">
+  <div class="wrap">
+    <h2>Want to see what I'd build for you?</h2>
+    <p class="lede">Book a 30 minute call. We'll go through your content and your offer, and you'll leave with a plan either way.</p>
+    <a class="btn" href="https://calendar.app.google/EyyWxpr6vkSLadYcA" target="_blank" rel="noopener">Book a call</a>
+    <p class="close-mail">Or email me at <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></p>
   </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="container foot">
+  <div class="wrap foot">
     <img src="assets/logo-white.svg" alt="Monetisore">
-    <a class="foot-ig" href="https://www.instagram.com/alamin.scales/" target="_blank" rel="noopener"><img src="assets/logo-instagram.png" alt="">@alamin.scales</a>
-    <span>© 2026 Monetisore · <a href="mailto:alamin@monetisore.com">alamin@monetisore.com</a></span>
+    <a href="https://www.instagram.com/alamin.scales/" target="_blank" rel="noopener">Instagram @alamin.scales</a>
+    <span>© 2026 Monetisore</span>
   </div>
 </footer>
-
-<button id="back-to-top" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
 
 <script>
   /* Always open at the top (unless the link points to a section), even on iPhone Safari */
@@ -676,21 +353,6 @@
   toTop();
   window.addEventListener('load', function () { toTop(); setTimeout(toTop, 60); });
   window.addEventListener('pageshow', function (e) { if (!e.persisted) toTop(); });
-
-  var btn = document.getElementById('back-to-top');
-  btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  window.addEventListener('scroll', function () { btn.classList.toggle('visible', window.scrollY > 500); }, { passive: true });
-
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('revealed'); });
-  }
 </script>
 </body>
 </html>
